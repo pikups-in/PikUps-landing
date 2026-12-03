@@ -1,0 +1,3244 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#087F5B" />
+    <title>Pikups</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22170%2071%20350%20352%22%3E%3Cpath%20fill%3D%22%2398F5CE%22%20fill-rule%3D%22evenodd%22%20d%3D%22M403.84%20334.01%20Q404.96%20335.00%20403.81%20335.95%20L402.15%20337.34%20Q401.00%20338.29%20399.72%20339.06%20L394.37%20342.24%20Q393.00%20343.06%20391.54%20343.72%20L380.46%20348.73%20Q379.00%20349.39%20377.45%20349.79%20L365.55%20352.82%20Q364.00%20353.21%20362.41%20353.36%20L354.59%20354.05%20Q353.00%20354.19%20351.40%20354.09%20L338.60%20353.31%20Q337.00%20353.21%20335.44%20352.84%20L325.56%20350.49%20Q324.00%20350.12%20322.51%20349.55%20L315.49%20346.86%20Q314.00%20346.28%20312.57%20345.56%20L305.43%20341.95%20Q304.00%20341.22%20302.66%20340.35%20L298.81%20337.86%20Q298.00%20337.34%20297.32%20336.66%20L296.34%20335.68%20Q295.66%20335.00%20296.37%20334.36%20L305.81%20325.92%20Q307.00%20324.86%20308.41%20324.09%20L318.59%20318.55%20Q320.00%20317.79%20321.53%20317.33%20L332.47%20314.08%20Q334.00%20313.62%20335.59%20313.47%20L349.41%20312.19%20Q351.00%20312.05%20352.60%20312.15%20L358.40%20312.53%20Q360.00%20312.63%20361.57%20312.93%20L365.43%20313.65%20Q367.00%20313.95%20368.55%20314.36%20L375.45%20316.18%20Q377.00%20316.59%20378.49%20317.17%20L381.51%20318.36%20Q383.00%20318.95%20384.39%20319.74%20L392.25%20324.21%20Q393.64%20325.00%20394.84%20326.06%20Z%22/%3E%3Cpath%20fill%3D%22%23006744%22%20fill-rule%3D%22evenodd%22%20d%3D%22M301.55%20184.93%20Q300.00%20185.33%20298.40%20185.40%20L291.60%20185.72%20Q290.00%20185.79%20288.42%20185.55%20L281.58%20184.48%20Q280.00%20184.24%20278.50%20183.68%20L273.50%20181.83%20Q272.00%20181.28%20270.63%20180.45%20L263.37%20176.02%20Q262.00%20175.19%20260.81%20174.12%20L256.26%20170.07%20Q255.07%20169.00%20254.12%20167.71%20L249.95%20162.05%20Q249.00%20160.76%20248.27%20159.33%20L245.73%20154.42%20Q245.00%20153.00%20244.59%20151.45%20L242.54%20143.55%20Q242.14%20142.00%20242.06%20140.40%20L241.72%20133.60%20Q241.64%20132.00%20241.86%20130.42%20L242.69%20124.58%20Q242.92%20123.00%20243.44%20121.49%20L245.48%20115.62%20Q246.00%20114.11%20246.81%20112.73%20L251.11%20105.38%20Q251.92%20104.00%20252.99%20102.81%20L257.19%2098.19%20Q258.26%2097.00%20259.53%2096.03%20L264.84%2091.97%20Q266.11%2091.00%20267.55%2090.30%20L273.56%2087.37%20Q275.00%2086.67%20276.54%2086.23%20L283.46%2084.27%20Q285.00%2083.83%20286.60%2083.75%20L294.40%2083.33%20Q296.00%2083.25%20297.59%2083.47%20L304.41%2084.40%20Q306.00%2084.62%20307.51%2085.13%20L313.49%2087.17%20Q315.00%2087.69%20316.39%2088.49%20L322.61%2092.09%20Q324.00%2092.89%20325.22%2093.92%20L330.03%2097.97%20Q331.26%2099.00%20332.27%20100.24%20L335.17%20103.76%20Q336.19%20105.00%20336.97%20106.39%20L340.46%20112.61%20Q341.25%20114.00%20341.72%20115.53%20L343.84%20122.47%20Q344.31%20124.00%20344.45%20125.59%20L345.04%20132.41%20Q345.18%20134.00%20345.02%20135.59%20L344.33%20142.41%20Q344.16%20144.00%20343.68%20145.52%20L341.49%20152.37%20Q341.00%20153.90%20340.20%20155.28%20L335.98%20162.61%20Q335.18%20164.00%20334.12%20165.20%20L329.06%20170.89%20Q328.00%20172.08%20326.72%20173.05%20L322.28%20176.41%20Q321.00%20177.37%20319.58%20178.10%20L312.42%20181.75%20Q311.00%20182.48%20309.45%20182.88%20Z%20M437.53%20209.26%20Q436.00%20209.74%20434.40%20209.84%20L427.60%20210.30%20Q426.00%20210.40%20424.41%20210.19%20L418.59%20209.41%20Q417.00%20209.20%20415.49%20208.66%20L410.51%20206.90%20Q409.00%20206.37%20407.62%20205.56%20L402.91%20202.81%20Q401.53%20202.00%20400.32%20200.95%20L396.98%20198.05%20Q395.77%20197.00%20394.76%20195.76%20L391.01%20191.14%20Q390.00%20189.90%20389.23%20188.49%20L387.55%20185.41%20Q386.79%20184.00%20386.33%20182.47%20L384.26%20175.53%20Q383.80%20174.00%20383.69%20172.40%20L383.35%20167.60%20Q383.23%20166.00%20383.36%20164.40%20L383.64%20160.60%20Q383.76%20159.00%20384.23%20157.47%20L386.36%20150.53%20Q386.83%20149.00%20387.61%20147.60%20L389.92%20143.40%20Q390.69%20142.00%20391.72%20140.78%20L395.55%20136.22%20Q396.58%20135.00%20397.81%20133.98%20L401.76%20130.74%20Q403.00%20129.73%20404.41%20128.97%20L409.59%20126.16%20Q411.00%20125.39%20412.53%20124.93%20L418.47%20123.12%20Q420.00%20122.65%20421.60%20122.53%20L427.40%20122.08%20Q429.00%20121.96%20430.59%20122.12%20L435.41%20122.63%20Q437.00%20122.79%20438.53%20123.26%20L444.47%20125.08%20Q446.00%20125.55%20447.40%20126.32%20L452.60%20129.20%20Q454.00%20129.98%20455.23%20131.00%20L458.84%20133.98%20Q460.07%20135.00%20461.11%20136.22%20L464.13%20139.78%20Q465.16%20141.00%20465.95%20142.39%20L468.34%20146.61%20Q469.13%20148.00%20469.62%20149.52%20L471.52%20155.48%20Q472.01%20157.00%20472.16%20158.59%20L472.59%20163.41%20Q472.73%20165.00%20472.60%20166.59%20L472.18%20171.41%20Q472.05%20173.00%20471.59%20174.53%20L469.84%20180.47%20Q469.38%20182.00%20468.62%20183.41%20L465.80%20188.59%20Q465.04%20190.00%20464.02%20191.23%20L460.24%20195.77%20Q459.22%20197.00%20458.00%20198.03%20L454.22%20201.23%20Q453.00%20202.27%20451.60%20203.04%20L445.40%20206.44%20Q444.00%20207.22%20442.47%20207.70%20Z%20M511.56%20305.43%20Q511.25%20307.00%20510.70%20308.50%20L505.86%20321.50%20Q505.31%20323.00%20504.59%20324.43%20L501.99%20329.57%20Q501.27%20331.00%20500.43%20332.36%20L495.88%20339.64%20Q495.03%20341.00%20494.06%20342.27%20L486.02%20352.73%20Q485.05%20354.00%20483.91%20355.12%20L467.98%20370.88%20Q466.84%20372.00%20465.58%20372.98%20L448.26%20386.43%20Q447.00%20387.41%20445.64%20388.25%20L437.36%20393.36%20Q436.00%20394.20%20434.58%20394.93%20L425.42%20399.68%20Q424.00%20400.41%20422.53%20401.04%20L416.47%20403.60%20Q415.00%20404.22%20413.48%20404.73%20L404.52%20407.71%20Q403.00%20408.21%20401.43%20408.51%20L389.87%20410.70%20Q389.00%20410.86%20388.13%20410.72%20L386.58%20410.47%20Q386.00%20410.38%20385.57%20409.98%20L384.95%20409.40%20Q384.52%20409.00%20384.32%20408.45%20L383.99%20407.58%20Q383.78%20407.00%20383.80%20406.38%20L383.85%20404.87%20Q383.88%20404.00%20384.19%20403.19%20L386.03%20398.49%20Q386.62%20397.00%20387.53%20395.69%20L391.98%20389.31%20Q392.89%20388.00%20394.02%20386.87%20L403.87%20376.96%20Q405.00%20375.83%20406.24%20374.82%20L427.76%20357.19%20Q429.00%20356.18%20430.18%20355.10%20L438.82%20347.17%20Q440.00%20346.09%20441.08%20344.91%20L450.00%20335.18%20Q451.08%20334.00%20452.03%20332.72%20L456.09%20327.28%20Q457.04%20326.00%20457.80%20324.59%20L460.60%20319.41%20Q461.36%20318.00%20461.72%20316.44%20L462.61%20312.56%20Q462.97%20311.00%20462.64%20309.43%20L462.05%20306.57%20Q461.72%20305.00%20460.68%20303.78%20L458.84%20301.62%20Q458.00%20300.63%20456.84%20300.06%20L455.05%20299.18%20Q454.00%20298.66%20452.84%20298.49%20L451.16%20298.25%20Q450.00%20298.08%20448.84%20298.24%20L447.16%20298.48%20Q446.00%20298.64%20444.93%20299.12%20L443.07%20299.96%20Q442.00%20300.45%20441.09%20301.19%20L439.77%20302.26%20Q438.87%20303.00%20438.06%20303.85%20L422.02%20320.84%20Q420.92%20322.00%20419.71%20323.05%20L412.86%20328.95%20Q411.65%20330.00%20410.35%20330.93%20L405.24%20334.61%20Q405.00%20334.78%20404.71%20334.75%20L404.29%20334.71%20Q404.00%20334.67%20403.77%20334.49%20L392.21%20325.01%20Q390.97%20324.00%20389.54%20323.28%20L380.53%20318.72%20Q379.11%20318.00%20377.55%20317.62%20L360.42%20313.38%20Q358.87%20313.00%20357.27%20312.94%20L351.60%20312.74%20Q350.00%20312.69%20348.41%20312.83%20L337.11%20313.86%20Q335.51%20314.00%20333.95%20314.36%20L328.40%20315.64%20Q326.85%20316.00%20325.35%20316.56%20L323.03%20317.44%20Q321.53%20318.00%20320.11%20318.73%20L309.24%20324.27%20Q307.81%20325.00%20306.58%20326.02%20L297.23%20333.82%20Q296.00%20334.85%20294.66%20333.97%20L290.34%20331.11%20Q289.00%20330.23%20287.79%20329.19%20L282.21%20324.36%20Q281.00%20323.32%20279.90%20322.16%20L260.89%20302.13%20Q259.82%20301.00%20258.42%20300.31%20L256.06%20299.15%20Q255.00%20298.63%20253.84%20298.43%20L252.15%20298.15%20Q251.00%20297.95%20249.84%20298.10%20L247.93%20298.34%20Q247.00%20298.46%20246.13%20298.81%20L244.87%20299.31%20Q244.00%20299.65%20243.25%20300.21%20L241.75%20301.31%20Q241.00%20301.86%20240.42%20302.59%20L239.58%20303.65%20Q239.00%20304.38%20238.74%20305.28%20L237.80%20308.46%20Q237.35%20310.00%20237.56%20311.59%20L237.92%20314.41%20Q238.13%20316.00%20238.79%20317.46%20L241.11%20322.54%20Q241.78%20324.00%20242.70%20325.31%20L247.90%20332.69%20Q248.82%20334.00%20249.90%20335.18%20L259.61%20345.82%20Q260.69%20347.00%20261.89%20348.05%20L275.80%20360.25%20Q277.00%20361.30%20278.25%20362.30%20L298.75%20378.83%20Q300.00%20379.83%20301.09%20381.00%20L309.27%20389.83%20Q310.36%20391.00%20311.19%20392.36%20L314.62%20397.96%20Q315.25%20399.00%20315.63%20400.16%20L316.27%20402.17%20Q316.54%20403.00%20316.60%20403.87%20L316.69%20405.23%20Q316.74%20406.00%20316.53%20406.74%20L316.22%20407.82%20Q316.00%20408.56%20315.42%20409.08%20L314.58%20409.84%20Q314.00%20410.35%20313.22%20410.40%20L310.45%20410.57%20Q309.00%20410.66%20307.58%20410.38%20L299.57%20408.77%20Q298.00%20408.45%20296.48%20407.95%20L286.52%20404.66%20Q285.00%20404.16%20283.52%20403.55%20L277.48%20401.02%20Q276.00%20400.40%20274.58%20399.67%20L263.42%20393.93%20Q262.00%20393.20%20260.65%20392.34%20L249.35%20385.07%20Q248.00%20384.20%20246.72%20383.24%20L237.28%20376.15%20Q236.00%20375.19%20234.79%20374.14%20L224.26%20365.05%20Q223.05%20364.00%20221.92%20362.87%20L212.13%20353.01%20Q211.00%20351.88%20209.96%20350.66%20L205.04%20344.85%20Q204.00%20343.63%20203.07%20342.32%20L196.68%20333.31%20Q195.76%20332.00%20195.00%20330.59%20L189.55%20320.41%20Q188.80%20319.00%20188.20%20317.52%20L185.38%20310.48%20Q184.78%20309.00%20184.33%20307.47%20L182.28%20300.53%20Q181.83%20299.00%20181.55%20297.43%20L179.95%20288.57%20Q179.67%20287.00%20179.57%20285.40%20L179.11%20277.60%20Q179.02%20276.00%20179.12%20274.40%20L179.64%20266.60%20Q179.74%20265.00%20180.07%20263.43%20L181.51%20256.57%20Q181.84%20255.00%20182.35%20253.48%20L184.02%20248.52%20Q184.53%20247.00%20185.19%20245.54%20L187.97%20239.46%20Q188.64%20238.00%20189.46%20236.63%20L191.99%20232.37%20Q192.81%20231.00%20193.82%20229.76%20L201.99%20219.65%20Q203.00%20218.41%20204.17%20217.31%20L207.83%20213.89%20Q209.00%20212.80%20210.27%20211.82%20L215.73%20207.62%20Q217.00%20206.64%20218.39%20205.85%20L231.61%20198.41%20Q233.00%20197.62%20234.52%20197.12%20L250.48%20191.79%20Q252.00%20191.28%20253.57%20190.96%20L257.43%20190.18%20Q259.00%20189.86%20260.59%20189.71%20L270.41%20188.78%20Q272.00%20188.63%20273.60%20188.71%20L288.40%20189.46%20Q290.00%20189.55%20291.56%20189.89%20L305.44%20192.90%20Q307.00%20193.24%20308.50%20193.79%20L322.50%20199.00%20Q324.00%20199.56%20325.41%20200.32%20L335.59%20205.79%20Q337.00%20206.54%20338.32%20207.45%20L358.68%20221.39%20Q360.00%20222.29%20361.50%20222.84%20L369.50%20225.74%20Q371.00%20226.29%20372.59%20226.42%20L375.41%20226.65%20Q377.00%20226.78%20378.60%20226.69%20L382.40%20226.49%20Q384.00%20226.40%20385.52%20225.91%20L412.48%20217.12%20Q414.00%20216.63%20415.57%20216.31%20L422.43%20214.91%20Q424.00%20214.59%20425.59%20214.44%20L434.41%20213.66%20Q436.00%20213.52%20437.60%20213.59%20L444.40%20213.85%20Q446.00%20213.91%20447.58%20214.14%20L457.42%20215.54%20Q459.00%20215.76%20460.53%20216.24%20L469.47%20219.01%20Q471.00%20219.48%20472.46%20220.14%20L478.54%20222.87%20Q480.00%20223.52%20481.35%20224.38%20L488.65%20229.02%20Q490.00%20229.88%20491.15%20230.99%20L498.85%20238.43%20Q500.00%20239.54%20500.94%20240.84%20L505.18%20246.70%20Q506.12%20248.00%20506.80%20249.45%20L510.57%20257.55%20Q511.25%20259.00%20511.61%20260.56%20L513.68%20269.44%20Q514.04%20271.00%20514.15%20272.60%20L514.63%20279.40%20Q514.75%20281.00%20514.65%20282.60%20L514.12%20291.40%20Q514.02%20293.00%20513.71%20294.57%20Z%20M356.40%20307.26%20Q358.00%20307.15%20359.54%20306.71%20L363.46%20305.57%20Q365.00%20305.13%20366.44%20304.42%20L369.56%20302.89%20Q371.00%20302.18%20372.28%20301.22%20L375.32%20298.96%20Q376.61%20298.00%20377.69%20296.82%20L380.10%20294.18%20Q381.18%20293.00%20382.01%20291.63%20L383.39%20289.37%20Q384.23%20288.00%20384.80%20286.51%20L385.96%20283.49%20Q386.54%20282.00%20386.81%20280.42%20L387.31%20277.58%20Q387.58%20276.00%20387.52%20274.40%20L387.30%20268.60%20Q387.24%20267.00%20386.82%20265.46%20L385.74%20261.54%20Q385.31%20260.00%20384.55%20258.59%20L382.82%20255.41%20Q382.06%20254.00%20381.03%20252.78%20L377.98%20249.20%20Q377.00%20248.05%20375.84%20247.09%20L374.16%20245.69%20Q373.00%20244.73%20371.67%20244.01%20L367.41%20241.69%20Q366.00%20240.93%20364.47%20240.44%20L360.53%20239.20%20Q359.00%20238.71%20357.40%20238.59%20L353.60%20238.30%20Q352.00%20238.17%20350.41%20238.32%20L346.59%20238.66%20Q345.00%20238.80%20343.47%20239.26%20L339.53%20240.44%20Q338.00%20240.90%20336.58%20241.63%20L333.42%20243.25%20Q332.00%20243.98%20330.75%20244.99%20L328.25%20247.00%20Q327.00%20248.00%20325.94%20249.20%20L323.63%20251.80%20Q322.57%20253.00%20321.80%20254.40%20L319.49%20258.60%20Q318.72%20260.00%20318.25%20261.53%20L317.06%20265.47%20Q316.59%20267.00%20316.58%20268.60%20L316.52%20277.40%20Q316.51%20279.00%20316.97%20280.53%20L318.16%20284.47%20Q318.62%20286.00%20319.36%20287.42%20L321.02%20290.58%20Q321.76%20292.00%20322.78%20293.24%20L324.99%20295.93%20Q326.00%20297.16%20327.24%20298.18%20L329.76%20300.25%20Q331.00%20301.26%20332.38%20302.07%20L334.62%20303.40%20Q336.00%20304.21%20337.50%20304.77%20L340.50%20305.87%20Q342.00%20306.43%20343.58%20306.67%20L348.42%20307.42%20Q350.00%20307.66%20351.60%20307.56%20Z%22/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap"
+    />
+    <style>
+      /* Layout concept: a route-line page. One yellow "auto" accent, a dotted route that threads hero, steps and status; phones show a live trip. */
+      :root {
+        --bg: #ffffff;
+        --surface: #ffffff;
+        --surface-2: #ecfdf5;
+        --ink: #0b1f18;
+        --muted: #4f675d;
+        --line: #d3e7dd;
+        --accent: #087f5b;
+        --accent-ink: #ffffff;
+        --accent-text: #087f5b;
+        --soft: #d1fae5;
+        --mint: #6ee7b7;
+        --deep: #063a2c;
+        --deep-ink: #ecfdf5;
+        --deep-muted: #9cc9b6;
+        --good: #087f5b;
+        --warn: #c2610a;
+        --bezel: #0b1f18;
+        --f-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+        --f-body: "Figtree", "Segoe UI", system-ui, sans-serif;
+        --f-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+        --r: 20px;
+        --shadow: 0 18px 40px -22px rgba(6, 58, 44, 0.35);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --bg: #07120d;
+          --surface: #0e1d16;
+          --surface-2: #12261c;
+          --ink: #ecfdf5;
+          --muted: #92b0a2;
+          --line: #1f3a2d;
+          --accent-text: #4ade9f;
+          --soft: #0f3a2b;
+          --deep: #04201a;
+          --good: #34d399;
+          --warn: #f59e42;
+          --bezel: #27463a;
+          color-scheme: dark;
+        }
+      }
+      :root[data-theme="dark"] {
+        --bg: #07120d;
+        --surface: #0e1d16;
+        --surface-2: #12261c;
+        --ink: #ecfdf5;
+        --muted: #92b0a2;
+        --line: #1f3a2d;
+        --accent-text: #4ade9f;
+        --soft: #0f3a2b;
+        --deep: #04201a;
+        --good: #34d399;
+        --warn: #f59e42;
+        --bezel: #27463a;
+        color-scheme: dark;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 400 17px/1.55 var(--f-body);
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      a {
+        color: inherit;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+      }
+      :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 8px;
+      }
+      .wrap {
+        max-width: 1180px;
+        margin-inline: auto;
+        padding-left: max(16px, env(safe-area-inset-left, 0px));
+        padding-right: max(16px, env(safe-area-inset-right, 0px));
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--f-display);
+        margin: 0;
+        text-wrap: balance;
+        letter-spacing: -0.025em;
+        line-height: 1.05;
+      }
+      h1 {
+        font-size: clamp(2.6rem, 5.6vw, 4.8rem);
+        font-weight: 700;
+      }
+      h2 {
+        font-size: clamp(1.9rem, 3.8vw, 3rem);
+        font-weight: 700;
+      }
+      h3 {
+        font-size: 1.3rem;
+        font-weight: 700;
+        line-height: 1.15;
+      }
+      p {
+        margin: 0;
+      }
+      .eyebrow {
+        font: 700 0.74rem/1 var(--f-mono);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent-text);
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+      }
+      .eyebrow::before {
+        content: "";
+        width: 22px;
+        height: 2px;
+        background: var(--accent);
+        border-radius: 2px;
+      }
+      .hl {
+        color: var(--accent-text);
+      }
+      .lead {
+        font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+        color: var(--muted);
+        max-width: 56ch;
+      }
+      section {
+        padding-block: clamp(64px, 9vw, 120px);
+      }
+
+      /* nav */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0 0 auto;
+        height: env(safe-area-inset-top, 0px);
+        z-index: 60;
+        background: var(--bg);
+      }
+      nav {
+        position: sticky;
+        top: env(safe-area-inset-top, 0px);
+        z-index: 50;
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      .nav-in {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        height: 68px;
+      }
+      :root {
+        --lg-b: #006744;
+        --lg-c: #0b2318;
+      }
+      :root[data-theme="dark"] {
+        --lg-b: #34d399;
+        --lg-c: #ecfdf5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme="light"]) {
+          --lg-b: #34d399;
+          --lg-c: #ecfdf5;
+        }
+      }
+      .lg-a {
+        fill: #98f5ce;
+      }
+      .lg-b {
+        fill: var(--lg-b);
+      }
+      .lg-c {
+        fill: var(--lg-c);
+      }
+      .logo svg {
+        flex: none;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font: 800 1.5rem var(--f-display);
+        text-decoration: none;
+        letter-spacing: -0.03em;
+      }
+      .nav-links {
+        display: flex;
+        gap: 26px;
+        margin-left: auto;
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: var(--muted);
+      }
+      .nav-links a:hover {
+        color: var(--ink);
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 999px;
+        padding: 10px 18px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        border: 0;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .pill.solid {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+      .pill.ghost {
+        background: transparent;
+        border: 1.5px solid var(--line);
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--accent-ink);
+        animation: pulse 1.8s infinite;
+      }
+      @keyframes pulse {
+        50% {
+          opacity: 0.25;
+        }
+      }
+      .theme-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1.5px solid var(--line);
+        background: transparent;
+        display: grid;
+        place-items: center;
+      }
+
+      /* hero */
+      .hero {
+        padding-block: clamp(40px, 6vw, 84px) clamp(56px, 8vw, 100px);
+        position: relative;
+        overflow: hidden;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: clamp(24px, 5vw, 72px);
+        align-items: center;
+      }
+      .hero-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+        align-items: flex-start;
+        min-width: 0;
+      }
+      .hero-actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .badge-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .store {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: var(--ink);
+        color: var(--bg);
+        border: 0;
+        border-radius: 14px;
+        padding: 10px 18px 10px 14px;
+        text-align: left;
+        position: relative;
+        min-width: 178px;
+      }
+      .store svg {
+        flex: none;
+      }
+      .store small {
+        display: block;
+        font: 500 0.66rem var(--f-mono);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        opacity: 0.75;
+      }
+      .store b {
+        font: 700 1.05rem/1.1 var(--f-display);
+      }
+      .store .soon {
+        position: absolute;
+        top: -9px;
+        right: -6px;
+        background: var(--mint);
+        color: #053d2c;
+        font: 700 0.62rem var(--f-mono);
+        font-style: normal;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        padding: 4px 8px;
+        border-radius: 999px;
+      }
+      .store:disabled {
+        cursor: not-allowed;
+      }
+      .hint {
+        font-size: 0.88rem;
+        color: var(--muted);
+        min-height: 1.4em;
+      }
+      .hero-stage {
+        position: relative;
+        display: grid;
+        place-items: center;
+        min-width: 0;
+      }
+      .hero-stage::before {
+        content: "";
+        position: absolute;
+        inset: 2% 4%;
+        border-radius: 40px;
+        background: linear-gradient(160deg, var(--surface-2), var(--soft));
+        border: 1px solid var(--line);
+      }
+      .float-chip {
+        position: absolute;
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 10px 14px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        box-shadow: var(--shadow);
+        z-index: 3;
+      }
+      .float-chip i {
+        width: 30px;
+        height: 30px;
+        border-radius: 9px;
+        display: grid;
+        place-items: center;
+        font-style: normal;
+        background: var(--deep);
+        color: var(--mint);
+      }
+      .float-chip.a {
+        left: -2%;
+        top: 16%;
+      }
+      .float-chip.b {
+        right: -2%;
+        bottom: 14%;
+      }
+
+      /* phone */
+      .phone {
+        width: min(300px, 100%);
+        background: var(--bezel);
+        border-radius: 42px;
+        padding: 10px;
+        position: relative;
+        z-index: 2;
+        box-shadow: 0 40px 70px -30px rgba(6, 58, 44, 0.55);
+      }
+      .screen {
+        background: var(--surface);
+        border-radius: 33px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        min-height: 520px;
+      }
+      .notch {
+        width: 90px;
+        height: 22px;
+        background: var(--bezel);
+        border-radius: 0 0 14px 14px;
+        margin: 0 auto -22px;
+        position: relative;
+        z-index: 3;
+      }
+      .app-top {
+        padding: 34px 18px 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .app-top b {
+        font: 800 1.15rem var(--f-display);
+        display: block;
+        line-height: 1.1;
+      }
+      .app-top span {
+        font-size: 0.74rem;
+        color: var(--muted);
+      }
+      .live {
+        font: 700 0.62rem var(--f-mono);
+        letter-spacing: 0.1em;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        color: var(--good);
+      }
+      .live::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: currentColor;
+        animation: pulse 1.4s infinite;
+      }
+      .live.stale {
+        color: var(--warn);
+      }
+      .track {
+        position: relative;
+        margin-inline: 12px;
+        border-radius: 20px;
+        background: var(--surface-2);
+        border: 1px solid var(--line);
+        padding: 16px 16px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+      .driver {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .driver .av {
+        width: 36px;
+        height: 36px;
+      }
+      .driver b {
+        display: block;
+        font-size: 0.88rem;
+        line-height: 1.2;
+      }
+      .driver small {
+        color: var(--muted);
+        font-size: 0.72rem;
+      }
+      .bar-wrap {
+        position: relative;
+        padding-top: 6px;
+      }
+      .rail {
+        height: 6px;
+        border-radius: 99px;
+        background: var(--line);
+        position: relative;
+      }
+      .fill {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        border-radius: 99px;
+        background: var(--accent);
+        width: 0;
+      }
+      .veh {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 22px;
+        height: 22px;
+        margin: -11px 0 0 -11px;
+        border-radius: 50%;
+        background: var(--surface);
+        border: 4px solid var(--accent);
+        box-shadow: 0 0 0 5px var(--soft);
+      }
+      .track.stale .fill,
+      .track.stale .veh {
+        background-color: var(--warn);
+        border-color: var(--warn);
+      }
+      .track.stale .fill {
+        background: var(--warn);
+      }
+      .track.stale .veh {
+        background: var(--surface);
+        box-shadow: 0 0 0 5px color-mix(in srgb, var(--warn) 25%, transparent);
+      }
+      .ends {
+        display: flex;
+        justify-content: space-between;
+        font: 500 0.66rem var(--f-mono);
+        color: var(--muted);
+        margin-top: 12px;
+        letter-spacing: 0.04em;
+      }
+      .stale-banner {
+        background: var(--warn);
+        color: #1a0e00;
+        border-radius: 10px;
+        padding: 7px 10px;
+        font-size: 0.72rem;
+        font-weight: 700;
+        display: none;
+      }
+      .track.stale .stale-banner {
+        display: block;
+      }
+      .card {
+        padding: 14px 18px 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        flex: 1;
+      }
+      .status {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .status b {
+        font: 700 1rem/1.2 var(--f-display);
+      }
+      .status small {
+        display: block;
+        color: var(--muted);
+        font-size: 0.74rem;
+        margin-top: 2px;
+      }
+      .fresh {
+        font: 700 0.62rem var(--f-mono);
+        padding: 5px 8px;
+        border-radius: 999px;
+        background: color-mix(in srgb, var(--good) 18%, transparent);
+        color: var(--good);
+        white-space: nowrap;
+      }
+      .fresh.stale {
+        background: color-mix(in srgb, var(--warn) 20%, transparent);
+        color: var(--warn);
+      }
+      .stops {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .stops li {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-size: 0.8rem;
+        padding: 6px 0;
+        position: relative;
+        color: var(--muted);
+      }
+      .stops li::before {
+        content: "";
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        border: 2px solid var(--line);
+        background: var(--surface);
+        flex: none;
+        z-index: 1;
+      }
+      .stops li:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        left: 5px;
+        top: 20px;
+        bottom: -8px;
+        border-left: 2px dotted var(--line);
+      }
+      .stops li.done {
+        color: var(--ink);
+      }
+      .stops li.done::before {
+        background: var(--good);
+        border-color: var(--good);
+      }
+      .stops li.now {
+        color: var(--ink);
+        font-weight: 700;
+      }
+      .stops li.now::before {
+        background: var(--accent);
+        border-color: var(--accent);
+      }
+      .stops time {
+        margin-left: auto;
+        font: 500 0.68rem var(--f-mono);
+        color: var(--muted);
+      }
+      .toast {
+        background: var(--deep);
+        color: var(--deep-ink);
+        border-radius: 14px;
+        padding: 10px 12px;
+        font-size: 0.76rem;
+        display: flex;
+        gap: 8px;
+        align-items: flex-start;
+      }
+      .toast svg {
+        flex: none;
+        color: var(--mint);
+        margin-top: 1px;
+      }
+
+      /* strip */
+      .strip {
+        background: var(--deep);
+        color: var(--deep-ink);
+        padding-block: 28px;
+      }
+      .strip-in {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      .strip-in > div {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        min-width: 0;
+      }
+      .strip b {
+        font: 700 clamp(1.5rem, 3vw, 2.2rem) var(--f-display);
+        color: var(--mint);
+        letter-spacing: -0.02em;
+      }
+      .strip span {
+        font-size: 0.88rem;
+        color: var(--deep-muted);
+      }
+
+      /* code steps */
+      .head {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: clamp(36px, 5vw, 64px);
+      }
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        position: relative;
+      }
+      .step {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--r);
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        min-width: 0;
+      }
+      .step .tag {
+        font: 700 0.72rem var(--f-mono);
+        letter-spacing: 0.12em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+      .step p {
+        color: var(--muted);
+        font-size: 0.98rem;
+      }
+      .code-demo {
+        display: flex;
+        gap: 8px;
+      }
+      .code-demo span {
+        flex: 1;
+        aspect-ratio: 1/1.15;
+        max-width: 58px;
+        border-radius: 12px;
+        background: var(--deep);
+        color: var(--mint);
+        display: grid;
+        place-items: center;
+        font: 700 1.7rem var(--f-mono);
+      }
+      .mini {
+        background: var(--surface-2);
+        border-radius: 14px;
+        padding: 12px 14px;
+        font-size: 0.84rem;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+      .mini .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        align-items: center;
+      }
+      .btn-fake {
+        background: var(--accent);
+        color: var(--accent-ink);
+        border-radius: 10px;
+        padding: 8px 12px;
+        font-weight: 700;
+        font-size: 0.8rem;
+        text-align: center;
+      }
+      .note-line {
+        margin-top: 28px;
+        color: var(--muted);
+        font-size: 0.95rem;
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .note-line svg {
+        flex: none;
+        margin-top: 3px;
+      }
+
+      /* live trip section */
+      .live-sec {
+        background: var(--surface-2);
+      }
+      .live-grid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: clamp(28px, 6vw, 90px);
+        align-items: center;
+      }
+      .ctrl {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 0;
+      }
+      .ctrl .opt {
+        text-align: left;
+        background: var(--surface);
+        border: 1.5px solid var(--line);
+        border-radius: 18px;
+        padding: 16px 18px;
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        transition:
+          border-color 0.2s,
+          transform 0.2s;
+      }
+      .ctrl .opt:hover {
+        border-color: var(--accent);
+      }
+      .ctrl .opt[aria-pressed="true"] {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 4px var(--soft);
+      }
+      .ctrl .opt .n {
+        width: 38px;
+        height: 38px;
+        border-radius: 12px;
+        background: var(--surface-2);
+        display: grid;
+        place-items: center;
+        font: 700 0.85rem var(--f-mono);
+        flex: none;
+      }
+      .ctrl .opt[aria-pressed="true"] .n {
+        background: var(--accent);
+        color: var(--accent-ink);
+      }
+      .ctrl .opt b {
+        display: block;
+        font-family: var(--f-display);
+        font-size: 1.08rem;
+      }
+      .ctrl .opt span {
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+      .switch {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-top: 8px;
+        padding: 16px 18px;
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        border-radius: 18px;
+        text-align: left;
+        width: 100%;
+      }
+      .switch .t {
+        width: 46px;
+        height: 26px;
+        border-radius: 99px;
+        background: var(--line);
+        position: relative;
+        flex: none;
+        transition: background 0.2s;
+      }
+      .switch .t::after {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--surface);
+        transition: transform 0.2s;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+      .switch[aria-pressed="true"] .t {
+        background: var(--warn);
+      }
+      .switch[aria-pressed="true"] .t::after {
+        transform: translateX(20px);
+      }
+      .switch b {
+        display: block;
+      }
+      .switch span {
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+      .sample {
+        font: 500 0.72rem var(--f-mono);
+        color: var(--muted);
+        text-align: center;
+        margin-top: 14px;
+      }
+
+      /* roles */
+      .tabs {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 28px;
+      }
+      .tab {
+        border: 1.5px solid var(--line);
+        background: transparent;
+        border-radius: 999px;
+        padding: 10px 20px;
+        font-weight: 700;
+      }
+      .tab[aria-selected="true"] {
+        background: var(--ink);
+        color: var(--bg);
+        border-color: var(--ink);
+      }
+      .role {
+        display: none;
+        grid-template-columns: 1fr 1fr;
+        gap: clamp(24px, 5vw, 64px);
+        align-items: center;
+      }
+      .role.on {
+        display: grid;
+      }
+      .role ul {
+        list-style: none;
+        margin: 20px 0 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .role li {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+      .role li svg {
+        flex: none;
+        margin-top: 4px;
+        color: var(--good);
+      }
+      .role .copy {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        min-width: 0;
+      }
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        min-width: 0;
+        box-shadow: var(--shadow);
+      }
+      .panel .bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font: 700 0.7rem var(--f-mono);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .child {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+        border-radius: 14px;
+        background: var(--surface-2);
+      }
+      .av {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        background: var(--deep);
+        color: var(--mint);
+        display: grid;
+        place-items: center;
+        font: 700 0.9rem var(--f-display);
+        flex: none;
+      }
+      .child b {
+        display: block;
+        line-height: 1.2;
+      }
+      .child small {
+        color: var(--muted);
+      }
+      .child .chip {
+        margin-left: auto;
+      }
+      .chip {
+        font: 700 0.66rem var(--f-mono);
+        padding: 5px 9px;
+        border-radius: 99px;
+        background: color-mix(in srgb, var(--good) 18%, transparent);
+        color: var(--good);
+        white-space: nowrap;
+      }
+      .chip.w {
+        background: color-mix(in srgb, var(--warn) 20%, transparent);
+        color: var(--warn);
+      }
+      .chip.n {
+        background: var(--surface-2);
+        color: var(--muted);
+      }
+      .big-code {
+        display: flex;
+        gap: 8px;
+      }
+      .big-code span {
+        flex: 1;
+        height: 64px;
+        border-radius: 14px;
+        background: var(--deep);
+        color: var(--mint);
+        display: grid;
+        place-items: center;
+        font: 700 2rem var(--f-mono);
+      }
+      .wallet {
+        background: var(--deep);
+        color: var(--deep-ink);
+        border-radius: 18px;
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+      }
+      .wallet small {
+        color: var(--deep-muted);
+        font: 500 0.7rem var(--f-mono);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .wallet b {
+        font: 700 2rem var(--f-display);
+        color: var(--mint);
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.86rem;
+      }
+      th {
+        text-align: left;
+        font: 700 0.66rem var(--f-mono);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--muted);
+        padding: 6px 8px 10px;
+      }
+      td {
+        padding: 10px 8px;
+        border-top: 1px solid var(--line);
+      }
+      .tw {
+        overflow-x: auto;
+      }
+
+      /* pricing */
+      .price-grid {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: clamp(24px, 5vw, 64px);
+        align-items: stretch;
+      }
+      .price {
+        background: var(--accent);
+        color: var(--accent-ink);
+        border-radius: 28px;
+        padding: clamp(26px, 4vw, 44px);
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        position: relative;
+        min-width: 0;
+      }
+      .price .amt {
+        font: 700 clamp(4rem, 8vw, 6rem)/0.9 var(--f-display);
+        letter-spacing: -0.05em;
+      }
+      .price .amt small {
+        font: 600 1.1rem var(--f-body);
+        letter-spacing: 0;
+      }
+      .price ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-weight: 600;
+      }
+      .price li {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+      }
+      .price li svg {
+        flex: none;
+        margin-top: 4px;
+      }
+      .price .fine {
+        font-size: 0.82rem;
+        opacity: 0.8;
+        border-top: 1px solid rgba(255, 255, 255, 0.35);
+        padding-top: 14px;
+      }
+      .honest {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 30px;
+        padding: clamp(26px, 4vw, 44px);
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        min-width: 0;
+      }
+      .two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .two h3 {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+        font-size: 1.05rem;
+      }
+      .two ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+      .two li {
+        padding-left: 22px;
+        position: relative;
+      }
+      .two li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0.55em;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+      }
+      .two .yes li::before {
+        background: var(--good);
+      }
+      .two .no li::before {
+        background: transparent;
+        border: 2px solid var(--warn);
+      }
+
+      /* trust */
+      .trust {
+        background: var(--deep);
+        color: var(--deep-ink);
+      }
+      .trust .eyebrow,
+      .trust .lead {
+        color: var(--deep-muted);
+      }
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1px;
+        background: color-mix(in srgb, var(--deep-ink) 16%, transparent);
+        border-radius: 26px;
+        overflow: hidden;
+        border: 1px solid color-mix(in srgb, var(--deep-ink) 16%, transparent);
+      }
+      .trust-grid > div {
+        background: var(--deep);
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 0;
+      }
+      .trust-grid svg {
+        color: var(--mint);
+      }
+      .trust-grid > div:last-child {
+        grid-column: span 2;
+      }
+      .trust-grid p {
+        color: var(--deep-muted);
+        font-size: 0.95rem;
+      }
+
+      /* coming soon */
+      .soon-sec {
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .soon-card {
+        background: linear-gradient(180deg, var(--surface-2), var(--surface));
+        border: 1px solid var(--line);
+        border-radius: 32px;
+        padding: clamp(32px, 6vw, 76px) clamp(18px, 4vw, 56px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 26px;
+        box-shadow: var(--shadow);
+        min-width: 0;
+      }
+      .soon-card .lead {
+        margin-inline: auto;
+      }
+      .road {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        width: 100%;
+        margin-top: 14px;
+        text-align: left;
+      }
+      .road > div {
+        padding: 18px;
+        border-radius: 18px;
+        background: var(--surface-2);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        min-width: 0;
+      }
+      .road small {
+        font: 700 0.68rem var(--f-mono);
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .road .s-built small {
+        color: var(--good);
+      }
+      .road .s-test small {
+        color: var(--warn);
+      }
+      .road .s-next small {
+        color: var(--muted);
+      }
+      .road p {
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+      .road b {
+        font-family: var(--f-display);
+        font-size: 1.1rem;
+      }
+
+      footer {
+        border-top: 1px solid var(--line);
+        padding-block: 40px;
+      }
+      .foot {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+      .foot-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .foot small {
+        color: var(--muted);
+        max-width: 80ch;
+        display: block;
+        font-size: 0.84rem;
+      }
+
+      .menu-btn {
+        display: none;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1.5px solid var(--line);
+        background: transparent;
+        place-items: center;
+        flex: none;
+        color: var(--ink);
+      }
+      .menu-btn .m-close {
+        display: none;
+      }
+      .menu-btn.open .m-close {
+        display: block;
+      }
+      .menu-btn.open .m-open {
+        display: none;
+      }
+      .m-menu {
+        border-top: 1px solid var(--line);
+        background: var(--bg);
+        padding-block: 8px 14px;
+        box-shadow: 0 24px 40px -24px rgba(0, 0, 0, 0.25);
+      }
+      .m-menu[hidden] {
+        display: none;
+      }
+      .m-menu .wrap {
+        display: flex;
+        flex-direction: column;
+      }
+      .m-menu a {
+        padding: 15px 4px;
+        font-weight: 700;
+        font-size: 1.05rem;
+        text-decoration: none;
+        color: var(--ink);
+        border-bottom: 1px solid var(--line);
+      }
+      .m-menu a:last-child {
+        border-bottom: 0;
+      }
+      /* Responsive finishing pass — no scaled-down desktop layouts. */
+      html {
+        scroll-padding-top: calc(88px + env(safe-area-inset-top, 0px));
+        color-scheme: light dark;
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+      }
+      .wrap {
+        padding-left: max(24px, env(safe-area-inset-left, 0px));
+        padding-right: max(24px, env(safe-area-inset-right, 0px));
+      }
+      nav {
+        top: 0;
+        padding-top: env(safe-area-inset-top, 0px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+      body::before {
+        display: none;
+      }
+      footer {
+        padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px));
+      }
+      #heroPhone,
+      #tripPhone {
+        width: 100%;
+        min-width: 0;
+        display: grid;
+        place-items: center;
+        position: relative;
+        z-index: 2;
+      }
+      .preview-label {
+        display: none;
+      }
+      .demo-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--accent-text);
+        font-size: 0.92rem;
+        font-weight: 700;
+        text-decoration: none;
+        min-height: 44px;
+      }
+      .demo-link span {
+        font-size: 1.15rem;
+      }
+      #stageBtns {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .eyebrow {
+        line-height: 1.4;
+        letter-spacing: 0.11em;
+      }
+      .eyebrow::before {
+        flex: none;
+      }
+      .child > div {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .status > div {
+        min-width: 0;
+      }
+      .driver > div {
+        min-width: 0;
+      }
+      .stops time {
+        flex: none;
+        white-space: nowrap;
+      }
+      .price .eyebrow::before {
+        background: currentColor;
+      }
+      .screen {
+        min-height: 0;
+      }
+      .phone {
+        width: min(300px, 100%);
+      }
+      .toast {
+        min-height: 53px;
+      }
+      .status {
+        min-height: 47px;
+      }
+      .track {
+        min-width: 0;
+      }
+      .m-menu {
+        max-height: calc(100dvh - 70px - env(safe-area-inset-top, 0px));
+        overflow-y: auto;
+        overscroll-behavior: contain;
+      }
+      .m-menu .mobile-launch {
+        color: var(--accent-text);
+        display: flex;
+        justify-content: space-between;
+      }
+      button,
+      a {
+        -webkit-tap-highlight-color: transparent;
+        touch-action: manipulation;
+      }
+      @media (max-width: 1050px) {
+        .nav-links {
+          display: none;
+        }
+        .nav-in .pill.solid {
+          margin-left: auto;
+        }
+        .menu-btn {
+          display: grid;
+        }
+      }
+      @media (max-width: 900px) {
+        .hero-grid,
+        .live-grid,
+        .price-grid,
+        .role.on {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .hero-copy {
+          max-width: 680px;
+        }
+        .hero-stage {
+          width: 100%;
+          max-width: 580px;
+          margin-inline: auto;
+          padding: 24px 0;
+        }
+        .hero-stage::before {
+          inset: 0;
+          border-radius: 32px;
+        }
+        .steps {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 12px;
+        }
+        .step {
+          padding: 18px;
+          gap: 12px;
+        }
+        .code-demo {
+          gap: 5px;
+        }
+        .code-demo span {
+          font-size: 1.25rem;
+          min-width: 0;
+        }
+        .trust-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .trust-grid > div:last-child {
+          grid-column: span 2;
+        }
+        .strip-in {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .live-grid {
+          gap: 24px;
+        }
+        .trip-preview {
+          max-width: 580px;
+          width: 100%;
+          margin-inline: auto;
+        }
+        .float-chip.a {
+          left: 0;
+        }
+        .float-chip.b {
+          right: 0;
+        }
+        .road {
+          gap: 10px;
+        }
+        .road > div {
+          padding: 14px;
+        }
+      }
+      @media (max-width: 680px) {
+        html {
+          scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px));
+        }
+        body {
+          font-size: 16px;
+          line-height: 1.55;
+        }
+        .wrap {
+          padding-left: max(20px, env(safe-area-inset-left, 0px));
+          padding-right: max(20px, env(safe-area-inset-right, 0px));
+        }
+        section {
+          padding-block: 48px;
+        }
+        h1 {
+          font-size: clamp(2.35rem, 9.4vw, 3.5rem);
+          line-height: 1.04;
+          letter-spacing: -0.045em;
+          text-wrap: initial;
+          max-width: 13ch;
+        }
+        h2 {
+          font-size: clamp(1.9rem, 7.2vw, 2.65rem);
+          line-height: 1.12;
+          letter-spacing: -0.035em;
+          text-wrap: initial;
+        }
+        h3 {
+          text-wrap: initial;
+        }
+        .lead {
+          font-size: 1rem;
+          line-height: 1.6;
+          max-width: 58ch;
+        }
+        .eyebrow {
+          font-size: 0.66rem;
+          letter-spacing: 0.095em;
+          gap: 8px;
+        }
+        .eyebrow::before {
+          width: 16px;
+        }
+        .desktop-break {
+          display: none;
+        }
+        .nav-in {
+          gap: 10px;
+          height: 64px;
+        }
+        .nav-in .logo {
+          margin-right: auto;
+          min-width: 0;
+        }
+        .nav-in .logo svg {
+          width: 122px;
+          height: auto;
+        }
+        .nav-in .pill.solid {
+          display: none;
+        }
+        .theme-btn,
+        .menu-btn {
+          width: 44px;
+          height: 44px;
+          flex: none;
+          border-radius: 14px;
+        }
+        .m-menu a {
+          min-height: 48px;
+          padding: 13px 0;
+        }
+        .hero {
+          padding-block: 28px 36px;
+        }
+        .hero-grid {
+          gap: 22px;
+        }
+        .hero-copy {
+          gap: 15px;
+        }
+        .hero-copy .lead {
+          max-width: 45ch;
+        }
+        .badge-row {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 9px;
+          width: 100%;
+          max-width: 420px;
+          margin-top: 5px;
+        }
+        .store {
+          min-width: 0;
+          width: 100%;
+          min-height: 57px;
+          gap: 8px;
+          padding: 9px 10px;
+          border-radius: 12px;
+          justify-content: flex-start;
+        }
+        .store svg {
+          width: 21px;
+          height: 21px;
+        }
+        .store small {
+          font-size: 0.54rem;
+          letter-spacing: 0;
+          line-height: 1.25;
+        }
+        .store b {
+          font-size: clamp(0.84rem, 3.6vw, 1.05rem);
+          white-space: nowrap;
+        }
+        .store .soon {
+          font-size: 0.52rem;
+          right: 6px;
+          top: -8px;
+          padding: 3px 6px;
+          letter-spacing: 0.04em;
+        }
+        .hint {
+          font-size: 0.78rem;
+          line-height: 1.45;
+          min-height: 0;
+          max-width: 42ch;
+        }
+        .demo-link {
+          margin-top: -8px;
+          font-size: 0.88rem;
+          min-height: 44px;
+        }
+        .hero-stage {
+          padding: 15px 14px 20px;
+          gap: 13px;
+          margin-top: 0;
+        }
+        .hero-stage::before {
+          border-radius: 24px;
+        }
+        .preview-label {
+          display: flex;
+          align-items: center;
+          gap: 6px;
+          font-size: 0.75rem;
+          font-weight: 700;
+          color: var(--ink);
+          z-index: 2;
+        }
+        .preview-label > span:last-child {
+          font-weight: 500;
+          color: var(--muted);
+        }
+        .preview-dot {
+          width: 7px;
+          height: 7px;
+          border-radius: 50%;
+          background: var(--good);
+        }
+        .float-chip {
+          display: none;
+        }
+        .phone {
+          width: min(286px, 100%);
+          border-radius: 31px;
+          padding: 7px;
+          box-shadow: 0 20px 34px -22px rgba(6, 58, 44, 0.65);
+        }
+        .screen {
+          border-radius: 25px;
+          min-height: 0;
+        }
+        .notch {
+          height: 17px;
+          width: 78px;
+          margin-bottom: -17px;
+          border-radius: 0 0 11px 11px;
+        }
+        .app-top {
+          padding: 25px 13px 10px;
+          gap: 8px;
+        }
+        .app-top b {
+          font-size: 1.04rem;
+        }
+        .app-top span {
+          font-size: 0.68rem;
+        }
+        .app-top .live {
+          font-size: 0.6rem;
+        }
+        .track {
+          margin-inline: 9px;
+          padding: 12px;
+          gap: 13px;
+          border-radius: 15px;
+        }
+        .driver {
+          gap: 8px;
+        }
+        .driver .av {
+          width: 31px;
+          height: 31px;
+        }
+        .driver small {
+          font-size: 0.68rem;
+          line-height: 1.3;
+          display: block;
+        }
+        .ends {
+          font-size: 0.59rem;
+          letter-spacing: 0;
+          margin-top: 10px;
+        }
+        .card {
+          padding: 12px 13px 13px;
+          gap: 9px;
+        }
+        .status b {
+          font-size: 0.93rem;
+        }
+        .status small {
+          font-size: 0.69rem;
+          line-height: 1.35;
+        }
+        .fresh {
+          font-size: 0.58rem;
+          padding: 5px 6px;
+        }
+        .stops li {
+          font-size: 0.73rem;
+          gap: 7px;
+          padding: 6px 0;
+        }
+        .stops time {
+          font-size: 0.62rem;
+        }
+        .toast {
+          font-size: 0.71rem;
+          line-height: 1.4;
+          min-height: 48px;
+          padding: 9px 10px;
+          border-radius: 12px;
+        }
+        .strip {
+          padding-block: 20px;
+        }
+        .strip-in {
+          gap: 0;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .strip-in > div {
+          padding: 12px 12px 12px 0;
+          gap: 4px;
+        }
+        .strip-in > div:nth-child(even) {
+          padding-left: 14px;
+          border-left: 1px solid #ffffff26;
+        }
+        .strip-in > div:nth-child(n + 3) {
+          border-top: 1px solid #ffffff26;
+        }
+        .strip b {
+          font-size: 1.65rem;
+          line-height: 1.1;
+        }
+        .strip span {
+          font-size: 0.78rem;
+          line-height: 1.4;
+        }
+        .head {
+          gap: 12px;
+          margin-bottom: 24px;
+        }
+        .steps,
+        .road,
+        .trust-grid {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        .steps {
+          gap: 12px;
+          counter-reset: step;
+        }
+        .step {
+          padding: 19px;
+          gap: 12px;
+          border-radius: 19px;
+          counter-increment: step;
+        }
+        .step .tag {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-size: 0.67rem;
+          letter-spacing: 0.06em;
+        }
+        .step .tag::before {
+          content: "0" counter(step);
+          display: grid;
+          place-items: center;
+          width: 29px;
+          height: 29px;
+          background: var(--soft);
+          color: var(--accent-text);
+          border-radius: 9px;
+          flex: none;
+        }
+        .step h3 {
+          font-size: 1.24rem;
+        }
+        .step p {
+          font-size: 0.92rem;
+          line-height: 1.55;
+        }
+        .code-demo {
+          gap: 8px;
+        }
+        .code-demo span {
+          font-size: 1.55rem;
+          max-width: 52px;
+        }
+        .note-line {
+          margin-top: 18px;
+          font-size: 0.8rem;
+        }
+        .live-grid {
+          display: flex;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 16px;
+        }
+        .live-grid .ctrl {
+          display: contents;
+        }
+        .live-grid .ctrl > .eyebrow {
+          order: 1;
+          align-self: flex-start;
+        }
+        .live-grid .ctrl > h2 {
+          order: 2;
+          margin-bottom: 0 !important;
+        }
+        .live-grid .ctrl > .lead {
+          order: 3;
+          margin-bottom: 0 !important;
+        }
+        #stageBtns {
+          order: 4;
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 8px;
+        }
+        .ctrl .opt {
+          padding: 11px 10px;
+          border-radius: 14px;
+          gap: 7px;
+          min-height: 76px;
+          align-items: flex-start;
+        }
+        .ctrl .opt .n {
+          width: 25px;
+          height: 25px;
+          border-radius: 8px;
+          font-size: 0.7rem;
+        }
+        .ctrl .opt b {
+          font-size: 0.83rem;
+          line-height: 1.22;
+        }
+        .ctrl .opt span span {
+          display: block;
+          font-size: 0.68rem;
+          line-height: 1.35;
+          margin-top: 4px;
+        }
+        .ctrl .opt[aria-pressed="true"] {
+          box-shadow: 0 0 0 2px var(--soft);
+        }
+        .live-grid .switch {
+          order: 5;
+          margin: 0;
+          padding: 12px;
+          gap: 10px;
+          border-radius: 14px;
+        }
+        .switch b {
+          font-size: 0.9rem;
+        }
+        .switch span {
+          font-size: 0.75rem;
+          line-height: 1.4;
+        }
+        .trip-preview {
+          order: 6;
+          padding: 17px 12px 12px;
+          border-radius: 23px;
+          border: 1px solid var(--line);
+          background: var(--surface);
+          max-width: none;
+        }
+        .sample {
+          font-size: 0.58rem;
+          line-height: 1.4;
+          margin-top: 13px;
+          letter-spacing: 0;
+        }
+        .tabs {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 4px;
+          padding: 4px;
+          background: var(--surface-2);
+          border: 1px solid var(--line);
+          border-radius: 15px;
+          margin-bottom: 21px;
+        }
+        .tab {
+          min-height: 44px;
+          border: 0;
+          border-radius: 11px;
+          padding: 10px;
+          font-size: 0.93rem;
+        }
+        .tab[aria-selected="true"] {
+          background: var(--accent);
+          color: var(--accent-ink);
+        }
+        .role.on {
+          gap: 20px;
+        }
+        .role ul {
+          gap: 12px;
+          margin-top: 12px;
+          font-size: 0.94rem;
+        }
+        .role li {
+          gap: 9px;
+        }
+        .panel {
+          padding: 14px;
+          gap: 10px;
+          border-radius: 18px;
+        }
+        .panel .bar {
+          font-size: 0.64rem;
+          gap: 8px;
+          letter-spacing: 0.06em;
+        }
+        .child {
+          padding: 10px;
+          gap: 8px;
+        }
+        .child .av {
+          width: 32px;
+          height: 32px;
+          font-size: 0.8rem;
+        }
+        .child b {
+          font-size: 0.93rem;
+        }
+        .child small {
+          font-size: 0.74rem;
+          line-height: 1.35;
+          display: block;
+        }
+        .child .chip {
+          font-size: 0.57rem;
+          padding: 5px 6px;
+        }
+        .big-code span {
+          height: 52px;
+          font-size: 1.55rem;
+          border-radius: 10px;
+        }
+        .price-grid {
+          gap: 14px;
+        }
+        .price,
+        .honest {
+          padding: 23px 20px;
+          border-radius: 22px;
+          gap: 18px;
+        }
+        .price .amt {
+          font-size: clamp(3.7rem, 15vw, 5rem);
+        }
+        .price .amt small {
+          font-size: 1rem;
+          white-space: nowrap;
+        }
+        .price ul {
+          font-size: 0.94rem;
+        }
+        .two {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 18px;
+        }
+        .two > div + div {
+          border-top: 1px solid var(--line);
+          padding-top: 18px;
+        }
+        .trust-grid {
+          border-radius: 20px;
+        }
+        .trust-grid > div {
+          padding: 20px;
+          gap: 9px;
+          display: grid;
+          grid-template-columns: 29px minmax(0, 1fr);
+          align-items: center;
+        }
+        .trust-grid > div:last-child {
+          grid-column: auto;
+        }
+        .trust-grid svg {
+          width: 25px;
+          height: 25px;
+        }
+        .trust-grid h3 {
+          font-size: 1.1rem;
+        }
+        .trust-grid p {
+          grid-column: 2;
+          font-size: 0.89rem;
+          line-height: 1.5;
+        }
+        .soon-card {
+          padding: 27px 15px 16px;
+          border-radius: 24px;
+          gap: 17px;
+        }
+        .soon-card .lead {
+          font-size: 0.95rem;
+        }
+        .road {
+          gap: 8px;
+          margin-top: 2px;
+        }
+        .road > div {
+          padding: 15px;
+          border-radius: 14px;
+        }
+        .road p {
+          font-size: 0.87rem;
+          line-height: 1.5;
+        }
+        .foot-top {
+          gap: 12px;
+        }
+        .foot small {
+          font-size: 0.79rem;
+          line-height: 1.55;
+        }
+        .foot-top .pill {
+          min-height: 44px;
+          padding: 10px 14px;
+          font-size: 0.8rem;
+        }
+        footer {
+          padding-top: 26px;
+          padding-bottom: calc(26px + env(safe-area-inset-bottom, 0px));
+        }
+      }
+      @media (max-width: 360px) {
+        .wrap {
+          padding-left: max(15px, env(safe-area-inset-left, 0px));
+          padding-right: max(15px, env(safe-area-inset-right, 0px));
+        }
+        h1 {
+          font-size: 2.15rem;
+        }
+        .store {
+          padding-inline: 7px;
+          gap: 6px;
+        }
+        .store svg {
+          width: 18px;
+          height: 18px;
+        }
+        .store b {
+          font-size: 0.83rem;
+        }
+        .store small {
+          font-size: 0.51rem;
+        }
+        .soon-card .badge-row {
+          grid-template-columns: minmax(0, 1fr);
+          max-width: 210px;
+          gap: 15px;
+        }
+        .soon-card .store {
+          justify-content: center;
+        }
+        .child .chip {
+          white-space: normal;
+          text-align: center;
+          max-width: 76px;
+        }
+        .panel {
+          padding: 12px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <symbol id="pikups-logo" viewBox="167 71 1122 352">
+          <path
+            class="lg-a"
+            fill-rule="evenodd"
+            d="M403.84 334.01 Q404.96 335.00 403.81 335.95 L402.15 337.34 Q401.00 338.29 399.72 339.06 L394.37 342.24 Q393.00 343.06 391.54 343.72 L380.46 348.73 Q379.00 349.39 377.45 349.79 L365.55 352.82 Q364.00 353.21 362.41 353.36 L354.59 354.05 Q353.00 354.19 351.40 354.09 L338.60 353.31 Q337.00 353.21 335.44 352.84 L325.56 350.49 Q324.00 350.12 322.51 349.55 L315.49 346.86 Q314.00 346.28 312.57 345.56 L305.43 341.95 Q304.00 341.22 302.66 340.35 L298.81 337.86 Q298.00 337.34 297.32 336.66 L296.34 335.68 Q295.66 335.00 296.37 334.36 L305.81 325.92 Q307.00 324.86 308.41 324.09 L318.59 318.55 Q320.00 317.79 321.53 317.33 L332.47 314.08 Q334.00 313.62 335.59 313.47 L349.41 312.19 Q351.00 312.05 352.60 312.15 L358.40 312.53 Q360.00 312.63 361.57 312.93 L365.43 313.65 Q367.00 313.95 368.55 314.36 L375.45 316.18 Q377.00 316.59 378.49 317.17 L381.51 318.36 Q383.00 318.95 384.39 319.74 L392.25 324.21 Q393.64 325.00 394.84 326.06 Z"
+          />
+          <path
+            class="lg-b"
+            fill-rule="evenodd"
+            d="M301.55 184.93 Q300.00 185.33 298.40 185.40 L291.60 185.72 Q290.00 185.79 288.42 185.55 L281.58 184.48 Q280.00 184.24 278.50 183.68 L273.50 181.83 Q272.00 181.28 270.63 180.45 L263.37 176.02 Q262.00 175.19 260.81 174.12 L256.26 170.07 Q255.07 169.00 254.12 167.71 L249.95 162.05 Q249.00 160.76 248.27 159.33 L245.73 154.42 Q245.00 153.00 244.59 151.45 L242.54 143.55 Q242.14 142.00 242.06 140.40 L241.72 133.60 Q241.64 132.00 241.86 130.42 L242.69 124.58 Q242.92 123.00 243.44 121.49 L245.48 115.62 Q246.00 114.11 246.81 112.73 L251.11 105.38 Q251.92 104.00 252.99 102.81 L257.19 98.19 Q258.26 97.00 259.53 96.03 L264.84 91.97 Q266.11 91.00 267.55 90.30 L273.56 87.37 Q275.00 86.67 276.54 86.23 L283.46 84.27 Q285.00 83.83 286.60 83.75 L294.40 83.33 Q296.00 83.25 297.59 83.47 L304.41 84.40 Q306.00 84.62 307.51 85.13 L313.49 87.17 Q315.00 87.69 316.39 88.49 L322.61 92.09 Q324.00 92.89 325.22 93.92 L330.03 97.97 Q331.26 99.00 332.27 100.24 L335.17 103.76 Q336.19 105.00 336.97 106.39 L340.46 112.61 Q341.25 114.00 341.72 115.53 L343.84 122.47 Q344.31 124.00 344.45 125.59 L345.04 132.41 Q345.18 134.00 345.02 135.59 L344.33 142.41 Q344.16 144.00 343.68 145.52 L341.49 152.37 Q341.00 153.90 340.20 155.28 L335.98 162.61 Q335.18 164.00 334.12 165.20 L329.06 170.89 Q328.00 172.08 326.72 173.05 L322.28 176.41 Q321.00 177.37 319.58 178.10 L312.42 181.75 Q311.00 182.48 309.45 182.88 Z M437.53 209.26 Q436.00 209.74 434.40 209.84 L427.60 210.30 Q426.00 210.40 424.41 210.19 L418.59 209.41 Q417.00 209.20 415.49 208.66 L410.51 206.90 Q409.00 206.37 407.62 205.56 L402.91 202.81 Q401.53 202.00 400.32 200.95 L396.98 198.05 Q395.77 197.00 394.76 195.76 L391.01 191.14 Q390.00 189.90 389.23 188.49 L387.55 185.41 Q386.79 184.00 386.33 182.47 L384.26 175.53 Q383.80 174.00 383.69 172.40 L383.35 167.60 Q383.23 166.00 383.36 164.40 L383.64 160.60 Q383.76 159.00 384.23 157.47 L386.36 150.53 Q386.83 149.00 387.61 147.60 L389.92 143.40 Q390.69 142.00 391.72 140.78 L395.55 136.22 Q396.58 135.00 397.81 133.98 L401.76 130.74 Q403.00 129.73 404.41 128.97 L409.59 126.16 Q411.00 125.39 412.53 124.93 L418.47 123.12 Q420.00 122.65 421.60 122.53 L427.40 122.08 Q429.00 121.96 430.59 122.12 L435.41 122.63 Q437.00 122.79 438.53 123.26 L444.47 125.08 Q446.00 125.55 447.40 126.32 L452.60 129.20 Q454.00 129.98 455.23 131.00 L458.84 133.98 Q460.07 135.00 461.11 136.22 L464.13 139.78 Q465.16 141.00 465.95 142.39 L468.34 146.61 Q469.13 148.00 469.62 149.52 L471.52 155.48 Q472.01 157.00 472.16 158.59 L472.59 163.41 Q472.73 165.00 472.60 166.59 L472.18 171.41 Q472.05 173.00 471.59 174.53 L469.84 180.47 Q469.38 182.00 468.62 183.41 L465.80 188.59 Q465.04 190.00 464.02 191.23 L460.24 195.77 Q459.22 197.00 458.00 198.03 L454.22 201.23 Q453.00 202.27 451.60 203.04 L445.40 206.44 Q444.00 207.22 442.47 207.70 Z M511.56 305.43 Q511.25 307.00 510.70 308.50 L505.86 321.50 Q505.31 323.00 504.59 324.43 L501.99 329.57 Q501.27 331.00 500.43 332.36 L495.88 339.64 Q495.03 341.00 494.06 342.27 L486.02 352.73 Q485.05 354.00 483.91 355.12 L467.98 370.88 Q466.84 372.00 465.58 372.98 L448.26 386.43 Q447.00 387.41 445.64 388.25 L437.36 393.36 Q436.00 394.20 434.58 394.93 L425.42 399.68 Q424.00 400.41 422.53 401.04 L416.47 403.60 Q415.00 404.22 413.48 404.73 L404.52 407.71 Q403.00 408.21 401.43 408.51 L389.87 410.70 Q389.00 410.86 388.13 410.72 L386.58 410.47 Q386.00 410.38 385.57 409.98 L384.95 409.40 Q384.52 409.00 384.32 408.45 L383.99 407.58 Q383.78 407.00 383.80 406.38 L383.85 404.87 Q383.88 404.00 384.19 403.19 L386.03 398.49 Q386.62 397.00 387.53 395.69 L391.98 389.31 Q392.89 388.00 394.02 386.87 L403.87 376.96 Q405.00 375.83 406.24 374.82 L427.76 357.19 Q429.00 356.18 430.18 355.10 L438.82 347.17 Q440.00 346.09 441.08 344.91 L450.00 335.18 Q451.08 334.00 452.03 332.72 L456.09 327.28 Q457.04 326.00 457.80 324.59 L460.60 319.41 Q461.36 318.00 461.72 316.44 L462.61 312.56 Q462.97 311.00 462.64 309.43 L462.05 306.57 Q461.72 305.00 460.68 303.78 L458.84 301.62 Q458.00 300.63 456.84 300.06 L455.05 299.18 Q454.00 298.66 452.84 298.49 L451.16 298.25 Q450.00 298.08 448.84 298.24 L447.16 298.48 Q446.00 298.64 444.93 299.12 L443.07 299.96 Q442.00 300.45 441.09 301.19 L439.77 302.26 Q438.87 303.00 438.06 303.85 L422.02 320.84 Q420.92 322.00 419.71 323.05 L412.86 328.95 Q411.65 330.00 410.35 330.93 L405.24 334.61 Q405.00 334.78 404.71 334.75 L404.29 334.71 Q404.00 334.67 403.77 334.49 L392.21 325.01 Q390.97 324.00 389.54 323.28 L380.53 318.72 Q379.11 318.00 377.55 317.62 L360.42 313.38 Q358.87 313.00 357.27 312.94 L351.60 312.74 Q350.00 312.69 348.41 312.83 L337.11 313.86 Q335.51 314.00 333.95 314.36 L328.40 315.64 Q326.85 316.00 325.35 316.56 L323.03 317.44 Q321.53 318.00 320.11 318.73 L309.24 324.27 Q307.81 325.00 306.58 326.02 L297.23 333.82 Q296.00 334.85 294.66 333.97 L290.34 331.11 Q289.00 330.23 287.79 329.19 L282.21 324.36 Q281.00 323.32 279.90 322.16 L260.89 302.13 Q259.82 301.00 258.42 300.31 L256.06 299.15 Q255.00 298.63 253.84 298.43 L252.15 298.15 Q251.00 297.95 249.84 298.10 L247.93 298.34 Q247.00 298.46 246.13 298.81 L244.87 299.31 Q244.00 299.65 243.25 300.21 L241.75 301.31 Q241.00 301.86 240.42 302.59 L239.58 303.65 Q239.00 304.38 238.74 305.28 L237.80 308.46 Q237.35 310.00 237.56 311.59 L237.92 314.41 Q238.13 316.00 238.79 317.46 L241.11 322.54 Q241.78 324.00 242.70 325.31 L247.90 332.69 Q248.82 334.00 249.90 335.18 L259.61 345.82 Q260.69 347.00 261.89 348.05 L275.80 360.25 Q277.00 361.30 278.25 362.30 L298.75 378.83 Q300.00 379.83 301.09 381.00 L309.27 389.83 Q310.36 391.00 311.19 392.36 L314.62 397.96 Q315.25 399.00 315.63 400.16 L316.27 402.17 Q316.54 403.00 316.60 403.87 L316.69 405.23 Q316.74 406.00 316.53 406.74 L316.22 407.82 Q316.00 408.56 315.42 409.08 L314.58 409.84 Q314.00 410.35 313.22 410.40 L310.45 410.57 Q309.00 410.66 307.58 410.38 L299.57 408.77 Q298.00 408.45 296.48 407.95 L286.52 404.66 Q285.00 404.16 283.52 403.55 L277.48 401.02 Q276.00 400.40 274.58 399.67 L263.42 393.93 Q262.00 393.20 260.65 392.34 L249.35 385.07 Q248.00 384.20 246.72 383.24 L237.28 376.15 Q236.00 375.19 234.79 374.14 L224.26 365.05 Q223.05 364.00 221.92 362.87 L212.13 353.01 Q211.00 351.88 209.96 350.66 L205.04 344.85 Q204.00 343.63 203.07 342.32 L196.68 333.31 Q195.76 332.00 195.00 330.59 L189.55 320.41 Q188.80 319.00 188.20 317.52 L185.38 310.48 Q184.78 309.00 184.33 307.47 L182.28 300.53 Q181.83 299.00 181.55 297.43 L179.95 288.57 Q179.67 287.00 179.57 285.40 L179.11 277.60 Q179.02 276.00 179.12 274.40 L179.64 266.60 Q179.74 265.00 180.07 263.43 L181.51 256.57 Q181.84 255.00 182.35 253.48 L184.02 248.52 Q184.53 247.00 185.19 245.54 L187.97 239.46 Q188.64 238.00 189.46 236.63 L191.99 232.37 Q192.81 231.00 193.82 229.76 L201.99 219.65 Q203.00 218.41 204.17 217.31 L207.83 213.89 Q209.00 212.80 210.27 211.82 L215.73 207.62 Q217.00 206.64 218.39 205.85 L231.61 198.41 Q233.00 197.62 234.52 197.12 L250.48 191.79 Q252.00 191.28 253.57 190.96 L257.43 190.18 Q259.00 189.86 260.59 189.71 L270.41 188.78 Q272.00 188.63 273.60 188.71 L288.40 189.46 Q290.00 189.55 291.56 189.89 L305.44 192.90 Q307.00 193.24 308.50 193.79 L322.50 199.00 Q324.00 199.56 325.41 200.32 L335.59 205.79 Q337.00 206.54 338.32 207.45 L358.68 221.39 Q360.00 222.29 361.50 222.84 L369.50 225.74 Q371.00 226.29 372.59 226.42 L375.41 226.65 Q377.00 226.78 378.60 226.69 L382.40 226.49 Q384.00 226.40 385.52 225.91 L412.48 217.12 Q414.00 216.63 415.57 216.31 L422.43 214.91 Q424.00 214.59 425.59 214.44 L434.41 213.66 Q436.00 213.52 437.60 213.59 L444.40 213.85 Q446.00 213.91 447.58 214.14 L457.42 215.54 Q459.00 215.76 460.53 216.24 L469.47 219.01 Q471.00 219.48 472.46 220.14 L478.54 222.87 Q480.00 223.52 481.35 224.38 L488.65 229.02 Q490.00 229.88 491.15 230.99 L498.85 238.43 Q500.00 239.54 500.94 240.84 L505.18 246.70 Q506.12 248.00 506.80 249.45 L510.57 257.55 Q511.25 259.00 511.61 260.56 L513.68 269.44 Q514.04 271.00 514.15 272.60 L514.63 279.40 Q514.75 281.00 514.65 282.60 L514.12 291.40 Q514.02 293.00 513.71 294.57 Z M356.40 307.26 Q358.00 307.15 359.54 306.71 L363.46 305.57 Q365.00 305.13 366.44 304.42 L369.56 302.89 Q371.00 302.18 372.28 301.22 L375.32 298.96 Q376.61 298.00 377.69 296.82 L380.10 294.18 Q381.18 293.00 382.01 291.63 L383.39 289.37 Q384.23 288.00 384.80 286.51 L385.96 283.49 Q386.54 282.00 386.81 280.42 L387.31 277.58 Q387.58 276.00 387.52 274.40 L387.30 268.60 Q387.24 267.00 386.82 265.46 L385.74 261.54 Q385.31 260.00 384.55 258.59 L382.82 255.41 Q382.06 254.00 381.03 252.78 L377.98 249.20 Q377.00 248.05 375.84 247.09 L374.16 245.69 Q373.00 244.73 371.67 244.01 L367.41 241.69 Q366.00 240.93 364.47 240.44 L360.53 239.20 Q359.00 238.71 357.40 238.59 L353.60 238.30 Q352.00 238.17 350.41 238.32 L346.59 238.66 Q345.00 238.80 343.47 239.26 L339.53 240.44 Q338.00 240.90 336.58 241.63 L333.42 243.25 Q332.00 243.98 330.75 244.99 L328.25 247.00 Q327.00 248.00 325.94 249.20 L323.63 251.80 Q322.57 253.00 321.80 254.40 L319.49 258.60 Q318.72 260.00 318.25 261.53 L317.06 265.47 Q316.59 267.00 316.58 268.60 L316.52 277.40 Q316.51 279.00 316.97 280.53 L318.16 284.47 Q318.62 286.00 319.36 287.42 L321.02 290.58 Q321.76 292.00 322.78 293.24 L324.99 295.93 Q326.00 297.16 327.24 298.18 L329.76 300.25 Q331.00 301.26 332.38 302.07 L334.62 303.40 Q336.00 304.21 337.50 304.77 L340.50 305.87 Q342.00 306.43 343.58 306.67 L348.42 307.42 Q350.00 307.66 351.60 307.56 Z"
+          />
+          <path
+            class="lg-c"
+            fill-rule="evenodd"
+            d="M739.39 202.35 Q738.00 203.14 736.43 203.42 L731.43 204.31 Q730.00 204.57 728.55 204.46 L726.20 204.29 Q725.00 204.20 723.84 203.86 L722.16 203.38 Q721.00 203.05 719.92 202.51 L718.16 201.64 Q717.00 201.06 716.09 200.14 L712.92 196.91 Q712.00 195.97 711.37 194.82 L710.45 193.15 Q709.81 192.00 709.58 190.71 L708.61 185.43 Q708.35 184.00 708.42 182.55 L708.54 180.20 Q708.60 179.00 708.90 177.84 L709.33 176.16 Q709.63 175.00 710.23 173.96 L712.47 170.09 Q713.10 169.00 714.01 168.13 L715.33 166.87 Q716.24 166.00 717.33 165.36 L718.91 164.42 Q720.00 163.77 721.24 163.50 L726.44 162.33 Q728.00 161.98 729.59 162.13 L735.45 162.72 Q737.00 162.87 738.43 163.49 L741.01 164.61 Q741.92 165.00 742.73 165.58 L743.89 166.42 Q744.69 167.00 745.30 167.78 L748.39 171.74 Q749.37 173.00 749.78 174.55 L751.08 179.45 Q751.49 181.00 751.47 182.60 L751.42 185.80 Q751.40 187.00 751.10 188.16 L750.67 189.84 Q750.38 191.00 749.85 192.07 L748.97 193.84 Q748.39 195.00 747.59 196.02 L746.16 197.84 Q745.25 199.00 743.97 199.73 Z M888.58 342.17 Q888.00 342.80 887.18 343.04 L884.45 343.83 Q883.00 344.25 881.49 344.24 L856.24 344.05 Q855.00 344.04 853.84 343.61 L852.13 342.97 Q851.00 342.55 850.13 341.72 L848.87 340.51 Q848.00 339.68 847.31 338.70 L818.43 297.55 Q818.04 297.00 817.45 296.67 L816.59 296.20 Q816.00 295.88 815.37 296.11 L813.16 296.92 Q812.00 297.35 811.02 298.09 L808.46 300.03 Q807.18 301.00 807.17 302.60 L806.82 333.96 Q806.81 335.00 806.57 336.01 L806.23 337.48 Q806.00 338.50 805.42 339.37 L804.41 340.89 Q804.00 341.50 803.42 341.95 L802.58 342.60 Q802.00 343.05 801.31 343.29 L799.87 343.78 Q799.00 344.08 798.08 344.08 L779.19 344.11 Q778.00 344.11 776.84 343.83 L775.16 343.43 Q774.00 343.15 773.11 342.35 L771.18 340.63 Q770.48 340.00 770.11 339.13 L769.56 337.81 Q769.22 337.00 769.11 336.13 L768.94 334.87 Q768.83 334.00 768.83 333.12 L768.82 178.49 Q768.82 177.00 769.15 175.55 L769.62 173.45 Q769.94 172.00 770.93 170.89 L772.61 169.02 Q773.52 168.00 774.82 167.56 L776.70 166.91 Q778.00 166.47 779.37 166.48 L797.74 166.53 Q799.00 166.54 800.16 167.03 L801.84 167.75 Q803.00 168.25 803.72 169.29 L805.37 171.68 Q806.28 173.00 806.38 174.60 L806.82 181.40 Q806.92 183.00 806.92 184.60 L807.02 259.64 Q807.02 260.00 807.30 260.23 L807.72 260.55 Q808.00 260.78 808.24 260.50 L840.68 223.21 Q841.73 222.00 842.87 220.87 L845.92 217.85 Q847.00 216.78 848.45 216.31 L850.55 215.63 Q852.00 215.16 853.52 215.14 L879.86 214.94 Q881.00 214.93 882.09 215.24 L883.88 215.75 Q884.77 216.00 885.42 216.66 L886.35 217.63 Q887.00 218.29 887.20 219.19 L887.63 221.09 Q887.83 222.00 887.51 222.87 L887.04 224.13 Q886.72 225.00 886.11 225.70 L847.23 270.54 Q846.83 271.00 846.62 271.58 L846.33 272.42 Q846.12 273.00 846.49 273.50 L888.84 331.24 Q889.40 332.00 889.78 332.87 L890.35 334.20 Q890.70 335.00 890.74 335.87 L890.79 337.20 Q890.83 338.00 890.59 338.76 L890.24 339.87 Q890.00 340.63 889.46 341.22 Z M572.80 343.34 Q571.50 343.00 570.55 342.04 L568.58 340.06 Q567.53 339.00 567.18 337.55 L566.68 335.45 Q566.33 334.00 566.33 332.51 L566.24 186.60 Q566.24 185.00 566.66 183.46 L567.45 180.54 Q567.88 179.00 568.98 177.84 L570.93 175.80 Q572.00 174.68 573.45 174.14 L575.55 173.36 Q577.00 172.81 578.55 172.81 L638.40 172.79 Q640.00 172.79 641.58 173.03 L652.42 174.66 Q654.00 174.90 655.51 175.42 L664.49 178.48 Q666.00 178.99 667.42 179.72 L670.43 181.27 Q671.86 182.00 673.12 182.98 L679.65 188.02 Q680.92 189.00 681.97 190.20 L686.95 195.89 Q688.00 197.10 688.73 198.52 L692.35 205.58 Q693.08 207.00 693.56 208.53 L695.70 215.47 Q696.17 217.00 696.44 218.58 L696.92 221.42 Q697.19 223.00 697.24 224.60 L697.41 230.40 Q697.46 232.00 697.31 233.59 L696.37 243.41 Q696.22 245.00 695.77 246.54 L693.76 253.46 Q693.32 255.00 692.60 256.43 L689.03 263.57 Q688.32 265.00 687.31 266.24 L683.01 271.55 Q682.00 272.80 680.79 273.85 L678.21 276.10 Q677.00 277.15 675.65 278.01 L670.35 281.39 Q669.00 282.25 667.53 282.88 L661.47 285.47 Q660.00 286.10 658.45 286.49 L651.55 288.24 Q650.00 288.63 648.41 288.82 L643.59 289.37 Q642.00 289.56 640.40 289.58 L607.08 290.00 Q606.72 290.00 606.50 290.29 L606.18 290.71 Q605.97 291.00 605.96 291.36 L605.85 332.40 Q605.84 334.00 605.35 335.52 L604.38 338.50 Q604.00 339.68 603.13 340.57 L601.86 341.87 Q601.00 342.74 599.84 343.12 L598.16 343.68 Q597.00 344.06 595.78 344.06 L577.35 344.16 Q576.00 344.17 574.69 343.83 Z M650.79 248.93 Q652.02 248.00 652.89 246.72 L654.14 244.86 Q655.00 243.58 655.57 242.15 L656.42 239.97 Q657.00 238.50 657.13 236.92 L657.67 230.46 Q657.80 229.00 657.62 227.55 L657.34 225.21 Q657.20 224.00 656.81 222.84 L656.25 221.16 Q655.86 220.00 655.22 218.95 L654.13 217.16 Q653.43 216.00 652.48 215.02 L650.99 213.48 Q650.00 212.45 648.77 211.71 L646.37 210.27 Q645.00 209.45 643.46 209.03 L639.54 207.96 Q638.00 207.54 636.40 207.53 L608.57 207.39 Q608.00 207.38 607.46 207.56 L606.67 207.82 Q606.13 208.00 606.13 208.57 L606.03 254.39 Q606.03 255.00 606.60 255.22 L607.43 255.53 Q608.00 255.75 608.61 255.74 L634.52 255.58 Q636.00 255.57 637.45 255.27 L639.55 254.83 Q641.00 254.53 642.37 253.98 L644.55 253.10 Q646.00 252.52 647.25 251.58 Z M1038.16 389.62 Q1037.00 389.36 1036.13 388.55 L1034.42 386.97 Q1033.37 386.00 1033.04 384.61 L1032.52 382.45 Q1032.17 381.00 1032.17 379.51 L1032.17 226.50 Q1032.17 225.00 1032.56 223.55 L1033.13 221.40 Q1033.51 220.00 1034.52 218.96 L1036.14 217.30 Q1037.00 216.42 1038.16 216.00 L1039.84 215.39 Q1041.00 214.98 1042.23 214.99 L1060.06 215.17 Q1061.00 215.18 1061.87 215.54 L1063.13 216.06 Q1064.00 216.42 1064.64 217.11 L1065.75 218.32 Q1066.38 219.00 1066.70 219.87 L1067.17 221.13 Q1067.49 222.00 1067.56 222.93 L1067.98 228.96 Q1068.00 229.25 1068.29 229.20 L1068.71 229.13 Q1069.00 229.07 1069.20 228.86 L1073.45 224.18 Q1074.52 223.00 1075.78 222.01 L1078.75 219.65 Q1080.00 218.65 1081.44 217.95 L1086.56 215.46 Q1088.00 214.76 1089.55 214.35 L1094.45 213.04 Q1096.00 212.63 1097.60 212.52 L1104.40 212.04 Q1106.00 211.93 1107.60 212.05 L1113.40 212.48 Q1115.00 212.60 1116.55 212.99 L1121.45 214.23 Q1123.00 214.63 1124.46 215.27 L1130.54 217.97 Q1132.00 218.61 1133.36 219.45 L1135.64 220.85 Q1137.00 221.68 1138.22 222.72 L1141.78 225.71 Q1143.00 226.75 1144.00 227.99 L1150.25 235.75 Q1151.25 237.00 1151.98 238.42 L1155.65 245.58 Q1156.38 247.00 1156.85 248.53 L1160.17 259.47 Q1160.64 261.00 1160.82 262.59 L1162.06 273.41 Q1162.24 275.00 1162.17 276.60 L1161.55 290.40 Q1161.48 292.00 1161.17 293.57 L1159.60 301.43 Q1159.29 303.00 1158.79 304.52 L1156.79 310.48 Q1156.29 312.00 1155.61 313.45 L1154.17 316.55 Q1153.50 318.00 1152.56 319.30 L1146.54 327.70 Q1145.60 329.00 1144.40 330.05 L1137.20 336.35 Q1136.00 337.41 1134.60 338.18 L1128.40 341.59 Q1127.00 342.36 1125.46 342.78 L1114.54 345.72 Q1113.00 346.14 1111.40 346.16 L1101.60 346.30 Q1100.00 346.32 1098.43 346.00 L1090.57 344.36 Q1089.00 344.03 1087.58 343.29 L1081.42 340.04 Q1080.00 339.30 1078.81 338.23 L1071.22 331.40 Q1071.00 331.20 1070.71 331.20 L1070.29 331.20 Q1070.00 331.20 1070.00 331.49 L1069.78 378.40 Q1069.78 380.00 1069.38 381.55 L1068.58 384.73 Q1068.25 386.00 1067.31 386.91 L1065.87 388.30 Q1065.00 389.14 1063.84 389.48 L1062.16 389.96 Q1061.00 390.30 1059.79 390.29 L1042.19 390.26 Q1041.00 390.25 1039.84 389.99 Z M1243.52 344.01 Q1242.00 344.52 1240.42 344.77 L1233.58 345.87 Q1232.00 346.12 1230.40 346.18 L1222.60 346.47 Q1221.00 346.53 1219.41 346.38 L1209.59 345.43 Q1208.00 345.27 1206.44 344.93 L1200.56 343.64 Q1199.00 343.30 1197.51 342.73 L1190.49 340.03 Q1189.00 339.46 1187.60 338.68 L1183.40 336.34 Q1182.00 335.56 1180.74 334.58 L1176.12 330.98 Q1174.86 330.00 1173.99 328.66 L1172.48 326.34 Q1171.61 325.00 1171.60 323.40 L1171.58 320.60 Q1171.56 319.00 1172.36 317.61 L1174.20 314.43 Q1175.00 313.05 1176.10 311.89 L1180.28 307.49 Q1181.00 306.74 1181.87 306.16 L1183.24 305.26 Q1184.00 304.76 1184.87 304.48 L1186.13 304.07 Q1187.00 303.79 1187.91 303.76 L1190.09 303.69 Q1191.00 303.66 1191.87 303.94 L1193.13 304.36 Q1194.00 304.64 1194.74 305.18 L1201.71 310.32 Q1203.00 311.27 1204.40 312.05 L1206.60 313.29 Q1208.00 314.07 1209.50 314.62 L1212.50 315.70 Q1214.00 316.25 1215.58 316.52 L1218.42 317.01 Q1220.00 317.29 1221.60 317.29 L1224.40 317.29 Q1226.00 317.29 1227.55 316.88 L1231.80 315.75 Q1233.00 315.43 1234.02 314.72 L1235.68 313.58 Q1236.53 313.00 1237.07 312.13 L1237.92 310.76 Q1238.39 310.00 1238.59 309.13 L1238.87 307.86 Q1239.07 307.00 1238.94 306.13 L1238.76 304.87 Q1238.64 304.00 1238.23 303.22 L1237.44 301.71 Q1237.07 301.00 1236.47 300.47 L1235.60 299.71 Q1235.00 299.18 1234.27 298.87 L1228.47 296.39 Q1227.00 295.76 1225.46 295.32 L1201.54 288.49 Q1200.00 288.05 1198.56 287.35 L1191.44 283.87 Q1190.00 283.16 1188.71 282.22 L1186.29 280.47 Q1185.00 279.53 1183.91 278.36 L1181.85 276.17 Q1180.76 275.00 1180.00 273.59 L1176.09 266.41 Q1175.33 265.00 1175.02 263.43 L1174.04 258.57 Q1173.73 257.00 1173.72 255.40 L1173.69 251.60 Q1173.68 250.00 1173.91 248.42 L1174.47 244.58 Q1174.70 243.00 1175.25 241.50 L1177.11 236.50 Q1177.67 235.00 1178.57 233.68 L1181.52 229.32 Q1182.41 228.00 1183.58 226.90 L1186.84 223.81 Q1188.00 222.71 1189.37 221.88 L1194.63 218.66 Q1196.00 217.82 1197.49 217.23 L1202.51 215.24 Q1204.00 214.65 1205.56 214.29 L1211.44 212.97 Q1213.00 212.62 1214.60 212.51 L1222.40 211.98 Q1224.00 211.87 1225.60 211.99 L1233.40 212.54 Q1235.00 212.65 1236.57 212.96 L1243.43 214.30 Q1245.00 214.61 1246.51 215.15 L1252.49 217.30 Q1254.00 217.84 1255.41 218.60 L1261.59 221.94 Q1263.00 222.70 1264.22 223.73 L1267.10 226.15 Q1268.11 227.00 1268.76 228.16 L1269.69 229.84 Q1270.34 231.00 1270.33 232.33 L1270.30 234.55 Q1270.29 236.00 1269.64 237.30 L1268.01 240.57 Q1267.30 242.00 1266.28 243.23 L1263.03 247.12 Q1262.00 248.35 1260.58 249.09 L1257.98 250.46 Q1256.96 251.00 1255.81 251.11 L1253.89 251.30 Q1253.00 251.39 1252.13 251.18 L1250.87 250.88 Q1250.00 250.68 1249.24 250.21 L1238.36 243.49 Q1237.00 242.65 1235.47 242.17 L1232.12 241.10 Q1231.00 240.75 1229.84 240.59 L1228.16 240.36 Q1227.00 240.21 1225.83 240.25 L1222.50 240.36 Q1221.00 240.41 1219.55 240.81 L1217.11 241.48 Q1216.00 241.78 1215.05 242.42 L1213.68 243.36 Q1212.73 244.00 1212.17 245.00 L1210.93 247.24 Q1210.51 248.00 1210.46 248.87 L1210.40 250.13 Q1210.36 251.00 1210.63 251.83 L1211.12 253.27 Q1211.36 254.00 1211.84 254.61 L1212.52 255.49 Q1213.00 256.10 1213.63 256.54 L1215.13 257.59 Q1216.00 258.20 1217.02 258.51 L1246.47 267.34 Q1248.00 267.80 1249.48 268.40 L1253.52 270.04 Q1255.00 270.64 1256.39 271.44 L1258.61 272.72 Q1260.00 273.52 1261.27 274.49 L1263.87 276.50 Q1265.00 277.38 1265.98 278.43 L1267.39 279.95 Q1268.37 281.00 1269.14 282.21 L1271.36 285.68 Q1272.21 287.00 1272.82 288.45 L1273.70 290.55 Q1274.31 292.00 1274.62 293.54 L1275.80 299.43 Q1276.12 301.00 1276.11 302.60 L1276.08 307.40 Q1276.07 309.00 1275.73 310.56 L1274.44 316.44 Q1274.10 318.00 1273.39 319.43 L1270.83 324.57 Q1270.12 326.00 1269.14 327.26 L1266.98 330.01 Q1266.00 331.28 1264.78 332.31 L1260.22 336.18 Q1259.00 337.21 1257.59 337.97 L1252.41 340.76 Q1251.00 341.51 1249.48 342.02 Z M740.87 343.85 Q740.00 344.05 739.11 344.05 L718.95 343.91 Q718.00 343.91 717.13 343.54 L715.67 342.92 Q715.00 342.63 714.44 342.16 L713.64 341.47 Q713.08 341.00 712.77 340.34 L711.40 337.45 Q710.71 336.00 710.71 334.40 L710.70 226.20 Q710.70 225.00 711.00 223.84 L711.56 221.67 Q711.74 221.00 712.10 220.41 L712.63 219.57 Q713.00 218.98 713.52 218.53 L715.30 217.00 Q716.00 216.39 716.87 216.07 L718.13 215.61 Q719.00 215.30 719.93 215.28 L735.54 215.03 Q737.00 215.00 738.45 215.19 L740.64 215.46 Q742.00 215.64 743.16 216.37 L744.84 217.42 Q746.00 218.15 746.64 219.36 L747.81 221.59 Q748.55 223.00 748.55 224.59 L748.65 334.11 Q748.65 335.00 748.47 335.87 L748.22 337.13 Q748.04 338.00 747.58 338.76 L746.54 340.46 Q746.00 341.36 745.13 341.94 L743.74 342.87 Q743.00 343.37 742.13 343.57 Z M996.18 334.24 Q995.00 335.32 993.61 336.13 L986.39 340.30 Q985.00 341.10 983.47 341.58 L973.53 344.71 Q972.00 345.19 970.41 345.36 L961.59 346.32 Q960.00 346.50 958.40 346.48 L950.60 346.36 Q949.00 346.34 947.42 346.09 L937.58 344.56 Q936.00 344.31 934.49 343.78 L928.51 341.66 Q927.00 341.12 925.63 340.29 L918.37 335.87 Q917.00 335.04 915.84 333.94 L910.77 329.10 Q909.61 328.00 908.72 326.67 L906.48 323.33 Q905.59 322.00 904.91 320.55 L902.50 315.45 Q901.82 314.00 901.37 312.46 L900.24 308.54 Q899.79 307.00 899.56 305.42 L898.58 298.58 Q898.35 297.00 898.35 295.40 L898.17 226.18 Q898.16 225.00 898.36 223.84 L898.64 222.16 Q898.83 221.00 899.54 220.06 L901.08 218.01 Q902.00 216.79 903.44 216.29 L905.55 215.55 Q907.00 215.04 908.54 215.05 L925.77 215.14 Q927.00 215.15 928.16 215.55 L929.84 216.13 Q931.00 216.53 931.82 217.45 L933.21 218.99 Q934.11 220.00 934.44 221.31 L935.01 223.55 Q935.38 225.00 935.38 226.50 L935.39 287.40 Q935.39 289.00 935.50 290.60 L935.78 294.40 Q935.89 296.00 936.38 297.52 L937.51 301.08 Q938.00 302.60 938.95 303.90 L941.05 306.78 Q942.00 308.07 943.34 308.95 L945.66 310.49 Q947.00 311.37 948.56 311.73 L953.44 312.87 Q955.00 313.23 956.59 313.03 L961.41 312.42 Q963.00 312.22 964.44 311.53 L967.56 310.04 Q969.00 309.35 970.10 308.18 L972.00 306.17 Q973.09 305.00 973.70 303.52 L975.34 299.48 Q975.95 298.00 976.14 296.41 L976.61 292.59 Q976.81 291.00 976.81 289.40 L976.75 226.49 Q976.75 225.00 977.10 223.55 L977.66 221.27 Q977.98 220.00 978.85 219.03 L980.55 217.15 Q981.00 216.66 981.58 216.33 L982.42 215.86 Q983.00 215.54 983.65 215.41 L985.13 215.14 Q986.00 214.97 986.89 214.98 L1004.75 215.19 Q1006.00 215.21 1007.16 215.66 L1009.15 216.45 Q1010.00 216.78 1010.64 217.42 L1011.58 218.36 Q1012.22 219.00 1012.60 219.83 L1013.24 221.20 Q1013.61 222.00 1013.75 222.87 L1013.95 224.13 Q1014.09 225.00 1014.08 225.88 L1014.03 292.40 Q1014.03 294.00 1013.88 295.59 L1013.45 300.41 Q1013.30 302.00 1012.99 303.57 L1011.81 309.43 Q1011.50 311.00 1010.92 312.49 L1008.61 318.51 Q1008.04 320.00 1007.14 321.32 L1002.90 327.58 Q1002.00 328.90 1000.82 329.98 Z M1098.40 312.40 Q1100.00 312.41 1101.56 312.06 L1104.52 311.42 Q1106.00 311.09 1107.38 310.49 L1109.43 309.59 Q1110.77 309.00 1111.95 308.13 L1113.66 306.87 Q1114.83 306.00 1115.79 304.89 L1117.29 303.16 Q1118.29 302.00 1119.02 300.65 L1120.77 297.41 Q1121.53 296.00 1122.00 294.47 L1122.91 291.53 Q1123.39 290.00 1123.59 288.41 L1124.21 283.59 Q1124.42 282.00 1124.41 280.40 L1124.41 277.60 Q1124.41 276.00 1124.18 274.42 L1123.62 270.58 Q1123.39 269.00 1122.91 267.47 L1122.00 264.53 Q1121.52 263.00 1120.78 261.58 L1119.06 258.32 Q1118.37 257.00 1117.43 255.84 L1116.08 254.16 Q1115.15 253.00 1113.98 252.07 L1112.20 250.64 Q1111.00 249.68 1109.61 249.02 L1106.34 247.47 Q1105.00 246.84 1103.55 246.51 L1101.41 246.02 Q1100.00 245.70 1098.55 245.68 L1096.45 245.66 Q1095.00 245.64 1093.58 245.93 L1090.57 246.55 Q1089.00 246.87 1087.55 247.56 L1084.40 249.05 Q1083.00 249.71 1081.77 250.67 L1080.00 252.05 Q1078.77 253.00 1077.80 254.21 L1075.76 256.75 Q1074.76 258.00 1074.04 259.43 L1072.45 262.57 Q1071.72 264.00 1071.30 265.54 L1070.24 269.46 Q1069.82 271.00 1069.76 272.60 L1069.44 281.40 Q1069.39 283.00 1069.64 284.58 L1070.44 289.48 Q1070.68 291.00 1071.19 292.45 L1071.93 294.55 Q1072.44 296.00 1073.18 297.35 L1074.26 299.34 Q1075.00 300.71 1075.98 301.91 L1077.99 304.40 Q1079.00 305.64 1080.30 306.58 L1082.72 308.33 Q1084.00 309.25 1085.45 309.86 L1087.64 310.78 Q1089.00 311.36 1090.45 311.65 L1092.55 312.09 Q1094.00 312.38 1095.48 312.39 Z"
+          />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path
+            d="M5 12.5l4.5 4.5L19 7.5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24">
+          <path
+            d="M6 17V11a6 6 0 1112 0v6l1.5 2h-15L6 17zM10 21h4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24">
+          <path
+            d="M12 21s7-6.2 7-11.5A7 7 0 005 9.5C5 14.8 12 21 12 21z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <circle cx="12" cy="9.5" r="2.4" fill="currentColor" />
+        </symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24">
+          <rect
+            x="5"
+            y="11"
+            width="14"
+            height="10"
+            rx="3"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="M8 11V8a4 4 0 118 0v3"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+        </symbol>
+        <symbol id="i-chat" viewBox="0 0 24 24">
+          <path
+            d="M4 5h16v11H9l-5 4V5z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="i-eye" viewBox="0 0 24 24">
+          <path
+            d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <circle cx="12" cy="12" r="3" fill="currentColor" />
+        </symbol>
+        <symbol id="i-key" viewBox="0 0 24 24">
+          <circle
+            cx="8"
+            cy="15"
+            r="4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="M11 12l9-9M16 7l3 3"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path
+            d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linejoin="round"
+          />
+        </symbol>
+        <symbol id="i-info" viewBox="0 0 24 24">
+          <circle
+            cx="12"
+            cy="12"
+            r="9"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="M12 11v6M12 7.5v.5"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+          />
+        </symbol>
+      </defs>
+    </svg>
+
+    <nav>
+      <div class="wrap nav-in">
+        <a class="logo" href="#top" aria-label="Pikups home"
+          ><svg
+            width="128"
+            height="40"
+            viewBox="0 0 1122 352"
+            aria-hidden="true"
+          >
+            <use href="#pikups-logo" /></svg
+        ></a>
+        <div class="nav-links">
+          <a href="#how">How it works</a><a href="#trip">Live trip</a
+          ><a href="#roles">Who it's for</a><a href="#pricing">Pricing</a
+          ><a href="#trust">Trust</a>
+        </div>
+        <a class="pill solid" href="#soon"
+          ><span class="dot"></span>App coming soon</a
+        >
+        <button
+          class="theme-btn"
+          id="themeBtn"
+          aria-label="Toggle light or dark theme"
+          title="Toggle theme"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+        <button
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mMenu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              class="m-open"
+              d="M4 7h16M4 12h16M4 17h16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+            <path
+              class="m-close"
+              d="M6 6l12 12M18 6L6 18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <div class="m-menu" id="mMenu" hidden>
+        <div class="wrap">
+          <a href="#how">How it works</a><a href="#trip">Live trip</a
+          ><a href="#roles">Who it's for</a><a href="#pricing">Pricing</a
+          ><a href="#trust">Trust</a
+          ><a class="mobile-launch" href="#soon"
+            >App coming soon <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main id="top">
+      <!-- HERO -->
+      <header class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow"
+              >For families who already trust their auto or van driver</span
+            >
+            <h1>The school ride, <span class="hl">finally in view.</span></h1>
+            <p class="lead">
+              Pikups links parents with their regular school driver. Get pickup
+              and drop-off updates, a driver-reported live location, and a
+              notice when something looks off. All in one app, on the phone you
+              already carry.
+            </p>
+            <div class="badge-row" id="badges">
+              <button
+                class="store"
+                disabled
+                aria-label="Google Play, coming soon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M4 3l10 9-10 9z" fill="#6EE7B7" />
+                  <path d="M4 3l12 7-2 2z" fill="#3BC878" />
+                  <path d="M4 21l12-7-2-2z" fill="#4C8DFF" />
+                  <path d="M16 10l4 2-4 2-2-2z" fill="#FF5A4F" />
+                </svg>
+                <span><small>Get it on</small><b>Google Play</b></span
+                ><i class="soon">Soon</i>
+              </button>
+              <button
+                class="store"
+                disabled
+                aria-label="App Store, coming soon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16.5 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.15-2.8.85-3.5.85s-1.8-.8-3-.8C6.9 7.4 5.4 8.3 4.6 9.7c-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7 2-1.100 2.800-2.200c.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.300-.9-2.300-3.500zM14.300 5.900c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.600 1.400-.6.700-1.100 1.700-.9 2.800 1 .1 2-.5 2.600-1.300z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span><small>Download on the</small><b>App Store</b></span
+                ><i class="soon">Soon</i>
+              </button>
+            </div>
+            <p class="hint" id="hint">
+              Android and iOS apps are in development. Launch dates will be
+              shared here first.
+            </p>
+            <a class="demo-link" href="#trip"
+              >Explore the live trip demo <span aria-hidden="true">↓</span></a
+            >
+          </div>
+          <div class="hero-stage">
+            <div class="preview-label">
+              <span class="preview-dot"></span> App preview
+              <span>· Sample trip</span>
+            </div>
+            <div class="float-chip a">
+              <i
+                ><svg width="16" height="16"><use href="#i-check" /></svg></i
+              >Aarav picked up · 7:34
+            </div>
+            <div class="float-chip b">
+              <i
+                ><svg width="16" height="16"><use href="#i-chat" /></svg></i
+              >Sign in with WhatsApp OTP
+            </div>
+            <div id="heroPhone"></div>
+          </div>
+        </div>
+      </header>
+
+      <div class="strip">
+        <div class="wrap strip-in">
+          <div>
+            <b>1 driver</b
+            ><span>per family, always a clear line of contact</span>
+          </div>
+          <div>
+            <b>Up to 6</b><span>children covered on one Family plan</span>
+          </div>
+          <div>
+            <b>₹149</b><span>per month, one plan, no tiers to decode</span>
+          </div>
+          <div>
+            <b>2 roles</b
+            ><span>parent and driver, each with their own view</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOW -->
+      <section id="how">
+        <div class="wrap">
+          <div class="head">
+            <span class="eyebrow">How it connects</span>
+            <h2>
+              One four-digit code <br class="desktop-break" />links a family to
+              <span class="hl">their driver.</span>
+            </h2>
+            <p class="lead">
+              No marketplace, no strangers. Your driver gets a permanent code.
+              You add your child, enter it, and send a request. The driver says
+              yes, and the ride is connected.
+            </p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="tag">Driver · Students tab</span>
+              <h3>Your driver shares their code</h3>
+              <div class="code-demo" aria-label="Sample driver code 4 7 2 9">
+                <span>4</span><span>7</span><span>2</span><span>9</span>
+              </div>
+              <p>
+                Generated once, unique to the driver, never changes. It
+                identifies the driver. It is not a password.
+              </p>
+            </article>
+            <article class="step">
+              <span class="tag">Parent · Add child</span>
+              <h3>You enter it and send a request</h3>
+              <div class="mini">
+                <div class="row">
+                  <b>Ramesh K.</b><span class="chip n">Auto · KA 05</span>
+                </div>
+                <div class="btn-fake">Send request</div>
+              </div>
+              <p>
+                You see a preview of the driver first. A family can have one
+                driver at a time, even while a request waits.
+              </p>
+            </article>
+            <article class="step">
+              <span class="tag">Driver · Accept</span>
+              <h3>The driver accepts, rides begin</h3>
+              <div class="mini">
+                <div class="row">
+                  <b>Sharma family</b><span class="chip">Accepted</span>
+                </div>
+                <div class="row">
+                  <span>Aarav, Diya</span><span class="chip n">2 children</span>
+                </div>
+              </div>
+              <p>
+                Nothing connects without both sides agreeing. From then on, trip
+                updates flow to you.
+              </p>
+            </article>
+          </div>
+          <p class="note-line">
+            <svg width="18" height="18"><use href="#i-info" /></svg>Sample names
+            and codes shown for illustration.
+          </p>
+        </div>
+      </section>
+
+      <!-- LIVE TRIP -->
+      <section class="live-sec" id="trip">
+        <div class="wrap live-grid">
+          <div class="ctrl">
+            <span class="eyebrow">Try a morning trip</span>
+            <h2 style="margin-bottom: 10px">
+              Follow the ride, <span class="hl">stop by stop.</span>
+            </h2>
+            <p class="lead" style="margin-bottom: 14px">
+              The driver records each pickup and drop-off. Parents see it as it
+              happens. Tap a stage, then try losing signal.
+            </p>
+            <div id="stageBtns" aria-label="Choose a sample trip stage"></div>
+            <button class="switch" id="staleBtn" aria-pressed="false">
+              <i class="t"></i>
+              <span
+                ><b>Simulate a signal drop</b
+                ><span
+                  >See how Pikups flags an old location instead of hiding
+                  it.</span
+                ></span
+              >
+            </button>
+          </div>
+          <div class="trip-preview">
+            <div
+              id="tripPhone"
+              style="display: grid; place-items: center"
+            ></div>
+            <p class="sample">SAMPLE DATA · DRIVER-REPORTED LOCATION</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROLES -->
+      <section id="roles">
+        <div class="wrap">
+          <div class="head">
+            <span class="eyebrow">Who it's for</span>
+            <h2>Two people. <span class="hl">One calm workflow.</span></h2>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Choose a role">
+            <button
+              class="tab"
+              role="tab"
+              aria-selected="true"
+              data-r="parent"
+              id="t-parent"
+              aria-controls="r-parent"
+            >
+              Parents
+            </button>
+            <button
+              class="tab"
+              role="tab"
+              aria-selected="false"
+              data-r="driver"
+              id="t-driver"
+              aria-controls="r-driver"
+            >
+              Drivers
+            </button>
+          </div>
+
+          <div
+            class="role on"
+            id="r-parent"
+            role="tabpanel"
+            aria-labelledby="t-parent"
+          >
+            <div class="copy">
+              <h3 style="font-size: clamp(1.6rem, 3vw, 2.2rem)">
+                Know where the ride is, and who has been picked up.
+              </h3>
+              <ul>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Add your children and choose who is covered, up to six on
+                    one plan.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >See the driver's reported location during a trip, with a
+                    clear warning when it is old.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Get notices for pickup and drop-off, and a heads-up before
+                    your coverage expires.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Protected by a one-time WhatsApp code and your own app
+                    PIN.</span
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="panel">
+              <div class="bar">
+                <span>My children</span><span>Family plan</span>
+              </div>
+              <div class="child">
+                <span class="av">A</span>
+                <div><b>Aarav</b><small>Picked up · 7:34</small></div>
+                <span class="chip">On the way</span>
+              </div>
+              <div class="child">
+                <span class="av">D</span>
+                <div><b>Diya</b><small>Waiting at stop 2</small></div>
+                <span class="chip w">Pickup soon</span>
+              </div>
+              <div class="child">
+                <span class="av">+</span>
+                <div>
+                  <b>Add a child</b
+                  ><small>Enter your driver's 4-digit code</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="role"
+            id="r-driver"
+            role="tabpanel"
+            aria-labelledby="t-driver"
+            hidden
+          >
+            <div class="copy">
+              <h3 style="font-size: clamp(1.6rem, 3vw, 2.2rem)">
+                Simple enough to use between pickups.
+              </h3>
+              <ul>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Register your vehicle and get your permanent four-digit
+                    code in minutes. No app PIN to remember.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Accept family requests, then tap to record each actual
+                    pickup and drop-off.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Your phone shares location during trips, so parents are not
+                    calling to ask where you are.</span
+                  >
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg
+                  ><span
+                    >Earn ₹40 every month from each parent who subscribes
+                    through you. A private wallet shows your earnings and when
+                    they are ready to withdraw.</span
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="panel">
+              <div class="bar">
+                <span>Students</span><span>Driver app</span>
+              </div>
+              <div>
+                <small style="color: var(--muted)">Your driver code</small>
+                <div
+                  class="big-code"
+                  aria-label="Sample driver code 4 7 2 9"
+                  style="margin-top: 8px"
+                >
+                  <span>4</span><span>7</span><span>2</span><span>9</span>
+                </div>
+              </div>
+              <div class="wallet">
+                <small>Wallet · available 16 Dec</small><b>₹186.25</b
+                ><small
+                  style="
+                    text-transform: none;
+                    letter-spacing: 0;
+                    font-family: var(--f-body);
+                  "
+                  >Sample figure. Withdraw by UPI.</small
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRICING + HONEST -->
+      <section id="pricing" style="background: var(--surface-2)">
+        <div class="wrap">
+          <div class="head">
+            <span class="eyebrow">Pricing and promises</span>
+            <h2>One plan. <span class="hl">Plain about what it does.</span></h2>
+          </div>
+          <div class="price-grid">
+            <div class="price">
+              <span class="eyebrow" style="color: #fff">Family plan</span>
+              <div class="amt">₹149<small> / month</small></div>
+              <ul>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg>Up to
+                  six active children
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg>One
+                  connected driver
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg>Trip
+                  updates and notices
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg>Live
+                  driver-reported location
+                </li>
+                <li>
+                  <svg width="20" height="20"><use href="#i-check" /></svg>Your
+                  driver earns ₹40 a month from your subscription
+                </li>
+              </ul>
+              <p class="fine">
+                Launch pricing during development. Subscription billing is still
+                being tested, so final plans may change before the app opens.
+              </p>
+            </div>
+            <div class="honest">
+              <h3 style="font-size: clamp(1.4rem, 2.6vw, 2rem)">
+                What Pikups shows, and what it can't.
+              </h3>
+              <div class="two">
+                <div class="yes">
+                  <h3>
+                    <svg width="20" height="20" style="color: var(--good)">
+                      <use href="#i-check" /></svg
+                    >It shows
+                  </h3>
+                  <ul>
+                    <li>Pickups and drop-offs the driver records</li>
+                    <li>Where the driver's phone reports the vehicle to be</li>
+                    <li>How old that location is</li>
+                    <li>Alerts when GPS goes quiet during a trip</li>
+                  </ul>
+                </div>
+                <div class="no">
+                  <h3>
+                    <svg width="20" height="20" style="color: var(--warn)">
+                      <use href="#i-info" /></svg
+                    >It can't
+                  </h3>
+                  <ul>
+                    <li>Prove a child is physically inside the vehicle</li>
+                    <li>Replace adult supervision or school procedures</li>
+                    <li>
+                      Replace a call to your driver when something feels wrong
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p style="color: var(--muted); font-size: 0.95rem">
+                Pikups is a visibility tool for a driver relationship you
+                already have. We would rather say that clearly than oversell it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST -->
+      <section class="trust" id="trust">
+        <div class="wrap">
+          <div class="head">
+            <span class="eyebrow">Built with care</span>
+            <h2>
+              Children's data deserves
+              <span class="hl" style="color: var(--mint)">careful rules.</span>
+            </h2>
+            <p class="lead">
+              Permissions are checked on the server, not trusted to a phone.
+              These are the principles the product is being built around.
+            </p>
+          </div>
+          <div class="trust-grid">
+            <div>
+              <svg width="32" height="32"><use href="#i-lock" /></svg>
+              <h3>Role-checked access</h3>
+              <p>
+                A parent only sees their own child's records. A parent cannot
+                open driver wallet screens.
+              </p>
+            </div>
+            <div>
+              <svg width="32" height="32"><use href="#i-chat" /></svg>
+              <h3>Verified by WhatsApp</h3>
+              <p>
+                Parents and drivers confirm their phone with a one-time code.
+                Parents add an app PIN for sensitive actions.
+              </p>
+            </div>
+            <div>
+              <svg width="32" height="32"><use href="#i-pin" /></svg>
+              <h3>Location only on trips</h3>
+              <p>
+                Location is shared from the driver's phone during trip tracking,
+                and old samples are cleaned up automatically.
+              </p>
+            </div>
+            <div>
+              <svg width="32" height="32"><use href="#i-key" /></svg>
+              <h3>Codes are not secrets</h3>
+              <p>
+                A driver code identifies the driver. A connection still needs
+                the parent's request and the driver's acceptance.
+              </p>
+            </div>
+            <div>
+              <svg width="32" height="32"><use href="#i-eye" /></svg>
+              <h3>Humans in the loop</h3>
+              <p>
+                Withdrawals and failed notices are reviewed by a person. Money
+                is released only after a recorded human decision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMING SOON -->
+      <section class="soon-sec" id="soon">
+        <div class="wrap">
+          <div class="soon-card">
+            <span class="eyebrow">Android and iOS</span>
+            <h2 style="max-width: 16ch">
+              The app is <span class="hl">coming soon.</span>
+            </h2>
+            <p class="lead">
+              We are testing on real phones before any family rides with Pikups.
+              Store links will appear here the day the apps are ready.
+            </p>
+            <div class="badge-row" style="justify-content: center">
+              <button
+                class="store"
+                disabled
+                aria-label="Google Play, coming soon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path d="M4 3l10 9-10 9z" fill="#6EE7B7" />
+                  <path d="M4 3l12 7-2 2z" fill="#3BC878" />
+                  <path d="M4 21l12-7-2-2z" fill="#4C8DFF" />
+                  <path d="M16 10l4 2-4 2-2-2z" fill="#FF5A4F" />
+                </svg>
+                <span><small>Get it on</small><b>Google Play</b></span
+                ><i class="soon">Soon</i>
+              </button>
+              <button
+                class="store"
+                disabled
+                aria-label="App Store, coming soon"
+              >
+                <svg
+                  width="26"
+                  height="26"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16.5 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.15-2.8.85-3.5.85s-1.8-.8-3-.8C6.9 7.4 5.4 8.3 4.6 9.7c-1.7 2.9-.4 7.2 1.2 9.5.8 1.1 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7 2-1.100 2.800-2.200c.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.300-.9-2.300-3.500zM14.300 5.900c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.600 1.400-.6.700-1.100 1.700-.9 2.800 1 .1 2-.5 2.600-1.300z"
+                    fill="currentColor"
+                  />
+                </svg>
+                <span><small>Download on the</small><b>App Store</b></span
+                ><i class="soon">Soon</i>
+              </button>
+            </div>
+            <div class="road">
+              <div class="s-built">
+                <small>Built</small><b>Parent and driver apps</b>
+                <p>Phone sign-in, driver codes, trips and notices.</p>
+              </div>
+              <div class="s-test">
+                <small>Testing now</small><b>Real-world checks</b>
+                <p>
+                  Background tracking on real phones, WhatsApp delivery and
+                  subscription billing.
+                </p>
+              </div>
+              <div class="s-next">
+                <small>Next</small><b>Pilot with families</b>
+                <p>
+                  Only after privacy, consent and driver verification steps are
+                  in place.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap foot">
+        <div class="foot-top">
+          <a class="logo" href="#top" aria-label="Pikups home"
+            ><svg
+              width="108"
+              height="34"
+              viewBox="0 0 1122 352"
+              aria-hidden="true"
+            >
+              <use href="#pikups-logo" /></svg
+          ></a>
+          <a class="pill ghost" href="#top">Back to top ↑</a>
+        </div>
+        <small
+          >Pikups is in development and is not yet carrying children or
+          accepting live subscription payments. It shows a driver-reported
+          journey and cannot prove a child is inside a vehicle. Human
+          supervision, school procedures and direct contact with the driver
+          remain necessary. All names, codes and amounts on this page are
+          samples. Privacy policy to be published before launch.</small
+        >
+        <small>© 2026 Pikups</small>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        /* theme toggle */
+        var root = document.documentElement;
+        var themeBtn = document.getElementById("themeBtn");
+        try {
+          var saved = localStorage.getItem("pikups-theme");
+          if (saved === "light" || saved === "dark")
+            root.setAttribute("data-theme", saved);
+        } catch (e) {}
+        function syncTheme() {
+          var dark =
+            root.getAttribute("data-theme") === "dark" ||
+            (!root.getAttribute("data-theme") &&
+              matchMedia("(prefers-color-scheme: dark)").matches);
+          themeBtn.setAttribute("aria-pressed", String(dark));
+          themeBtn.setAttribute(
+            "aria-label",
+            dark ? "Switch to light theme" : "Switch to dark theme",
+          );
+        }
+        syncTheme();
+        matchMedia("(prefers-color-scheme: dark)").addEventListener(
+          "change",
+          syncTheme,
+        );
+        themeBtn.addEventListener("click", function () {
+          var dark =
+            root.getAttribute("data-theme") === "dark" ||
+            (!root.getAttribute("data-theme") &&
+              matchMedia("(prefers-color-scheme: dark)").matches);
+          root.setAttribute("data-theme", dark ? "light" : "dark");
+          try {
+            localStorage.setItem("pikups-theme", dark ? "light" : "dark");
+          } catch (e) {}
+          syncTheme();
+        });
+
+        /* store badges hint */
+        document
+          .getElementById("badges")
+          .addEventListener("click", function () {
+            document.getElementById("hint").textContent =
+              "Not available yet. The apps are still being tested.";
+          });
+
+        /* trip phone */
+        var STAGES = [
+          {
+            t: 0.0,
+            title: "Trip started",
+            sub: "Ramesh is leaving for the first stop",
+            time: "7:18",
+            toast: "Ramesh started the morning trip.",
+            stops: ["now", "", ""],
+          },
+          {
+            t: 0.36,
+            title: "Aarav picked up",
+            sub: "On the way to stop 2",
+            time: "7:34",
+            toast: "Aarav has been picked up by Ramesh.",
+            stops: ["done", "now", ""],
+          },
+          {
+            t: 0.68,
+            title: "Diya picked up",
+            sub: "Heading to school",
+            time: "7:46",
+            toast: "Diya has been picked up by Ramesh.",
+            stops: ["done", "done", "now"],
+          },
+          {
+            t: 1,
+            title: "Dropped at school",
+            sub: "Trip complete",
+            time: "8:05",
+            toast: "Aarav and Diya were dropped at school.",
+            stops: ["done", "done", "done"],
+          },
+        ];
+        var STOP_NAMES = [
+          "Aarav · Lake View Rd",
+          "Diya · Maple Lane",
+          "Greenfield School",
+        ];
+        var STOP_TIMES = ["7:34", "7:46", "8:05"];
+
+        function phoneHTML(id) {
+          return (
+            '<div class="phone"><div class="notch"></div><div class="screen">' +
+            '<div class="app-top"><div><b>Morning ride</b><span>Ramesh K. · Auto KA 05</span></div><span class="live" data-live>LIVE</span></div>' +
+            '<div class="track" data-map><div class="stale-banner">Location is old. Call your driver.</div>' +
+            '<div class="driver"><span class="av">R</span><div><b>Ramesh K.</b><small>Location shared from driver phone</small></div></div>' +
+            '<div class="bar-wrap"><div class="rail"><div class="fill" data-fill></div><div class="veh" data-v></div></div>' +
+            '<div class="ends"><span>HOME STOPS</span><span>SCHOOL 8:05</span></div></div></div>' +
+            '<div class="card">' +
+            '<div class="status"><div><b data-title></b><small data-sub></small></div><span class="fresh" data-fresh>9s ago</span></div>' +
+            '<ul class="stops">' +
+            STOP_NAMES.map(function (n, i) {
+              return (
+                '<li data-stop="' +
+                i +
+                '">' +
+                n +
+                "<time>" +
+                STOP_TIMES[i] +
+                "</time></li>"
+              );
+            }).join("") +
+            "</ul>" +
+            '<div class="toast"><svg width="16" height="16"><use href="#i-bell"/></svg><span data-toast></span></div>' +
+            "</div></div></div>"
+          );
+        }
+
+        function Trip(mount, id) {
+          mount.innerHTML = phoneHTML(id);
+          var v = mount.querySelector("[data-v]"),
+            fl = mount.querySelector("[data-fill]"),
+            map = mount.querySelector("[data-map]");
+          var cur = 0,
+            stale = false,
+            raf = null,
+            pos = 0,
+            secs = 9,
+            timer = null;
+          function place(t) {
+            var w = t * 100 + "%";
+            fl.style.width = w;
+            v.style.left = w;
+          }
+          function tween(to) {
+            cancelAnimationFrame(raf);
+            if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+              pos = to;
+              place(pos);
+              return;
+            }
+            var from = pos,
+              start = null,
+              dur = 1400;
+            (function f(ts) {
+              if (!start) start = ts;
+              var k = Math.min(1, (ts - start) / dur);
+              k = 1 - Math.pow(1 - k, 3);
+              pos = from + (to - from) * k;
+              place(pos);
+              if (k < 1) raf = requestAnimationFrame(f);
+            })(performance.now());
+          }
+          function render() {
+            var s = STAGES[cur];
+            mount.querySelector("[data-title]").textContent = s.title;
+            mount.querySelector("[data-sub]").textContent = s.sub;
+            mount.querySelector("[data-toast]").textContent = s.toast;
+            mount.querySelectorAll("[data-stop]").forEach(function (li, i) {
+              li.className = s.stops[i] || "";
+            });
+            var done = cur === 3;
+            var fr = mount.querySelector("[data-fresh]"),
+              lv = mount.querySelector("[data-live]");
+            map.classList.toggle("stale", stale && !done);
+            fr.classList.toggle("stale", stale && !done);
+            lv.classList.toggle("stale", stale && !done);
+            if (stale && !done) {
+              fr.textContent = "4 min old";
+              lv.textContent = "OLD";
+            } else {
+              lv.textContent = done ? "ENDED" : "LIVE";
+              fr.textContent = done ? "Done" : secs + "s ago";
+            }
+          }
+          function tick() {
+            secs = Math.max(2, Math.round(2 + Math.random() * 10));
+            if (!stale) render();
+          }
+          return {
+            go: function (i) {
+              cur = i;
+              tween(STAGES[i].t);
+              secs = Math.round(3 + Math.random() * 8);
+              render();
+            },
+            setStale: function (b) {
+              stale = b;
+              render();
+            },
+            start: function () {
+              tween(0);
+              render();
+              timer = setInterval(tick, 3000);
+            },
+            get cur() {
+              return cur;
+            },
+          };
+        }
+
+        var hero = Trip(document.getElementById("heroPhone"), "hp");
+        hero.start();
+        var auto = 0;
+        var heroTimer = setInterval(function () {
+          if (
+            document.hidden ||
+            matchMedia("(prefers-reduced-motion: reduce)").matches
+          )
+            return;
+          auto = (auto + 1) % 4;
+          hero.go(auto);
+        }, 3800);
+
+        var trip = Trip(document.getElementById("tripPhone"), "tp");
+        trip.start();
+        var box = document.getElementById("stageBtns");
+        STAGES.forEach(function (s, i) {
+          var b = document.createElement("button");
+          b.className = "opt";
+          b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+          b.innerHTML =
+            '<span class="n">' +
+            (i + 1) +
+            "</span><span><b>" +
+            s.title +
+            "</b><span>" +
+            s.time +
+            " · " +
+            s.sub +
+            "</span></span>";
+          b.addEventListener("click", function () {
+            box.querySelectorAll(".opt").forEach(function (o, j) {
+              o.setAttribute("aria-pressed", j === i ? "true" : "false");
+            });
+            trip.go(i);
+          });
+          box.appendChild(b);
+        });
+        var sb = document.getElementById("staleBtn");
+        sb.addEventListener("click", function () {
+          var on = sb.getAttribute("aria-pressed") !== "true";
+          sb.setAttribute("aria-pressed", on ? "true" : "false");
+          trip.setStale(on);
+        });
+
+        /* roles */
+        var tabs = Array.from(document.querySelectorAll(".tab"));
+        function selectTab(t) {
+          tabs.forEach(function (x) {
+            x.setAttribute("aria-selected", String(x === t));
+            x.tabIndex = x === t ? 0 : -1;
+          });
+          document.querySelectorAll(".role").forEach(function (r) {
+            var on = r.id === "r-" + t.dataset.r;
+            r.classList.toggle("on", on);
+            r.hidden = !on;
+          });
+        }
+        selectTab(tabs[0]);
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            selectTab(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            var next =
+              e.key === "ArrowRight"
+                ? (i + 1) % tabs.length
+                : e.key === "ArrowLeft"
+                  ? (i + tabs.length - 1) % tabs.length
+                  : e.key === "Home"
+                    ? 0
+                    : e.key === "End"
+                      ? tabs.length - 1
+                      : -1;
+            if (next >= 0) {
+              e.preventDefault();
+              selectTab(tabs[next]);
+              tabs[next].focus();
+            }
+          });
+        });
+      })();
+
+      (function () {
+        var b = document.getElementById("menuBtn"),
+          m = document.getElementById("mMenu");
+        if (!b || !m) return;
+        function set(o) {
+          m.hidden = !o;
+          b.setAttribute("aria-expanded", o);
+          b.setAttribute("aria-label", o ? "Close menu" : "Open menu");
+          b.classList.toggle("open", o);
+        }
+        b.addEventListener("click", function () {
+          set(m.hidden);
+        });
+        m.addEventListener("click", function (e) {
+          if (e.target.closest("a")) set(false);
+        });
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") set(false);
+        });
+        matchMedia("(min-width:1051px)").addEventListener(
+          "change",
+          function (e) {
+            if (e.matches) set(false);
+          },
+        );
+      })();
+    </script>
+  </body>
+</html>
